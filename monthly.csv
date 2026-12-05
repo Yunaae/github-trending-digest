@@ -1,29 +1,29 @@
 Month,Rank,Project,Made by,What it does,Language,Stars gained this month,Total stars,Link
-December 2026,1,forma,wrong-nebula,"A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",Rust,5880,5880,https://github.com/wrong-nebula/forma
-December 2026,2,Claude-BugHunter,elementalsouls,"A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681…",Python,4947,34730,https://github.com/elementalsouls/Claude-BugHunter
-December 2026,3,firecrawl,firecrawl,"Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",TypeScript,2908,216478,https://github.com/firecrawl/firecrawl
-December 2026,4,superpowers,obra,An agentic skills framework & software development methodology that works.,Shell,2899,332418,https://github.com/obra/superpowers
-December 2026,5,diagram-design,cathrynlavery,"Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram…",HTML,2693,78743,https://github.com/cathrynlavery/diagram-design
-December 2026,6,Ghost-Downloader-3,XiaoYouChR,The only downloader you need. 下载器的集大成者。,Python,2629,24460,https://github.com/XiaoYouChR/Ghost-Downloader-3
-December 2026,7,WSM,mxhm11cr,"Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",C++,2466,2466,https://github.com/mxhm11cr/WSM
-December 2026,8,autoclip,zhouxiaoka,"AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源…",Python,2459,21758,https://github.com/zhouxiaoka/autoclip
-December 2026,9,last30days-skill,mvanhorn,"AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a…",Python,2270,80375,https://github.com/mvanhorn/last30days-skill
-December 2026,10,phonebox,ersinkoc,"Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124…",JavaScript,2189,11538,https://github.com/ersinkoc/phonebox
-December 2026,11,CLI-Anything,HKUDS,"""CLI-Anything: Making ALL Software Agent-Native"" -- CLI-Hub:https://clianything.cc/",Python,2016,70700,https://github.com/HKUDS/CLI-Anything
-December 2026,12,minimind,jingyaogong,🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.,Python,1852,75417,https://github.com/jingyaogong/minimind
-December 2026,13,nvdriver,QuixiAI,(no description),Rust,1671,5796,https://github.com/QuixiAI/nvdriver
-December 2026,14,rust-anything,erkamyaman,"Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript,…",Rust,1615,13574,https://github.com/erkamyaman/rust-anything
-December 2026,15,llm.asm,alesha-pro,"Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI…",Python,1546,5618,https://github.com/alesha-pro/llm.asm
-December 2026,16,mandy,ProjectLeonida,"A continuation of Leonida, the Xbox > PC port interface for GTA VI",Python,1543,5236,https://github.com/ProjectLeonida/mandy
-December 2026,17,AFFiNE,toeverything,"There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning,…",TypeScript,1520,82245,https://github.com/toeverything/AFFiNE
-December 2026,18,rustyfiles,gelenmedya,"A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style…",Rust,1496,3426,https://github.com/gelenmedya/rustyfiles
-December 2026,19,stitch-skills,google-labs-code,A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open…,TypeScript,1483,16250,https://github.com/google-labs-code/stitch-skills
-December 2026,20,unkernel,pithings,"A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",TypeScript,1475,6160,https://github.com/pithings/unkernel
-December 2026,21,app-store-compliance,mjmirza,Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection…,Shell,1415,11049,https://github.com/mjmirza/app-store-compliance
-December 2026,22,f-ck_data_brokers,gary23w,"f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on…",Python,1315,4422,https://github.com/gary23w/f-ck_data_brokers
-December 2026,23,100x-engineer-skill,DeadInternetStudios,"100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",JavaScript,1306,4076,https://github.com/DeadInternetStudios/100x-engineer-skill
-December 2026,24,Arke,Koimsurai,"A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",Rust,1290,3574,https://github.com/Koimsurai/Arke
-December 2026,25,agent_skills,janestreet,Agent skills,—,1266,13752,https://github.com/janestreet/agent_skills
+December 2026,1,Strata,Niko1221,"Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine,…",C++,20719,51593,https://github.com/Niko1221/Strata
+December 2026,2,skills,mattpocock,Skills for Real Engineers. Straight from my .agents directory.,Shell,19706,340115,https://github.com/mattpocock/skills
+December 2026,3,forma,wrong-nebula,"A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",Rust,8923,8923,https://github.com/wrong-nebula/forma
+December 2026,4,free-claude-code,Alishahryar1,"Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from…",Python,8033,76967,https://github.com/Alishahryar1/free-claude-code
+December 2026,5,Claude-BugHunter,elementalsouls,"A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681…",Python,4947,34730,https://github.com/elementalsouls/Claude-BugHunter
+December 2026,6,WSM,mxhm11cr,"Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",C++,3551,3551,https://github.com/mxhm11cr/WSM
+December 2026,7,chrome-devtools-mcp,ChromeDevTools,Chrome DevTools for coding agents,TypeScript,3366,60836,https://github.com/ChromeDevTools/chrome-devtools-mcp
+December 2026,8,llama.cpp,ggml-org,LLM inference in C/C++,C++,3156,137462,https://github.com/ggml-org/llama.cpp
+December 2026,9,firecrawl,firecrawl,"Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",TypeScript,2908,216478,https://github.com/firecrawl/firecrawl
+December 2026,10,phonebox,ersinkoc,"Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124…",JavaScript,2902,12251,https://github.com/ersinkoc/phonebox
+December 2026,11,superpowers,obra,An agentic skills framework & software development methodology that works.,Shell,2899,332418,https://github.com/obra/superpowers
+December 2026,12,diagram-design,cathrynlavery,"Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram…",HTML,2693,78743,https://github.com/cathrynlavery/diagram-design
+December 2026,13,Ghost-Downloader-3,XiaoYouChR,The only downloader you need. 下载器的集大成者。,Python,2629,24460,https://github.com/XiaoYouChR/Ghost-Downloader-3
+December 2026,14,autoclip,zhouxiaoka,"AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源…",Python,2459,21758,https://github.com/zhouxiaoka/autoclip
+December 2026,15,rust-anything,erkamyaman,"Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript,…",Rust,2305,14264,https://github.com/erkamyaman/rust-anything
+December 2026,16,last30days-skill,mvanhorn,"AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a…",Python,2270,80375,https://github.com/mvanhorn/last30days-skill
+December 2026,17,CLI-Anything,HKUDS,"""CLI-Anything: Making ALL Software Agent-Native"" -- CLI-Hub:https://clianything.cc/",Python,2016,70700,https://github.com/HKUDS/CLI-Anything
+December 2026,18,llm.asm,alesha-pro,"Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI…",Python,1899,5971,https://github.com/alesha-pro/llm.asm
+December 2026,19,minimind,jingyaogong,🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.,Python,1852,75417,https://github.com/jingyaogong/minimind
+December 2026,20,rustyfiles,gelenmedya,"A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style…",Rust,1769,3699,https://github.com/gelenmedya/rustyfiles
+December 2026,21,unkernel,pithings,"A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",TypeScript,1730,6415,https://github.com/pithings/unkernel
+December 2026,22,Arke,Koimsurai,"A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",Rust,1695,3979,https://github.com/Koimsurai/Arke
+December 2026,23,nvdriver,QuixiAI,(no description),Rust,1671,5796,https://github.com/QuixiAI/nvdriver
+December 2026,24,100x-engineer-skill,DeadInternetStudios,"100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",JavaScript,1651,4421,https://github.com/DeadInternetStudios/100x-engineer-skill
+December 2026,25,Lyra,luka0x12,A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the…,Python,1598,1598,https://github.com/luka0x12/Lyra
 November 2026,1,craft-anything,storytold,"Craft Anything: understand how any software works, and craft your own.",Rust,42872,45509,https://github.com/storytold/craft-anything
 November 2026,2,dsh-Go,ccch1mneyyy,dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。,Dart,27517,30680,https://github.com/ccch1mneyyy/dsh-Go
 November 2026,3,Leonida,ItsNotRexed,Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6,Python,23867,23867,https://github.com/ItsNotRexed/Leonida
