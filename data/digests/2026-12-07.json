@@ -1,0 +1,192 @@
+[
+ {
+  "name": "stablyai/orca",
+  "gain": 15240,
+  "stars": 162988,
+  "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+  "language": "TypeScript"
+ },
+ {
+  "name": "wrong-nebula/sculta",
+  "gain": 12469,
+  "stars": 12469,
+  "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+  "language": "Rust",
+  "created_at": "2026-12-02"
+ },
+ {
+  "name": "wrong-nebula/forma",
+  "gain": 10793,
+  "stars": 10793,
+  "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+  "language": "Rust",
+  "created_at": "2026-12-02"
+ },
+ {
+  "name": "larpcity/larp",
+  "gain": 8587,
+  "stars": 8587,
+  "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+  "language": "HLSL",
+  "created_at": "2026-12-05"
+ },
+ {
+  "name": "elementalsouls/Claude-BugHunter",
+  "gain": 7983,
+  "stars": 36265,
+  "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+  "language": "Python"
+ },
+ {
+  "name": "VoltAgent/awesome-design-md",
+  "gain": 5939,
+  "stars": 136717,
+  "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+ },
+ {
+  "name": "obra/superpowers",
+  "gain": 5642,
+  "stars": 334387,
+  "description": "An agentic skills framework & software development methodology that works.",
+  "language": "Shell"
+ },
+ {
+  "name": "mxhm11cr/WSM",
+  "gain": 4925,
+  "stars": 4925,
+  "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+  "language": "C++",
+  "created_at": "2026-12-02"
+ },
+ {
+  "name": "Niko1221/Strata",
+  "gain": 4805,
+  "stars": 55845,
+  "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+  "language": "C++"
+ },
+ {
+  "name": "cathrynlavery/diagram-design",
+  "gain": 4658,
+  "stars": 80303,
+  "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+  "language": "HTML"
+ },
+ {
+  "name": "gamingwithhomie/larp",
+  "gain": 4258,
+  "stars": 4258,
+  "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+  "language": "HLSL",
+  "created_at": "2026-12-05"
+ },
+ {
+  "name": "mvanhorn/last30days-skill",
+  "gain": 4233,
+  "stars": 81866,
+  "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+  "language": "Python"
+ },
+ {
+  "name": "zhouxiaoka/autoclip",
+  "gain": 4162,
+  "stars": 22986,
+  "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+  "language": "Python"
+ },
+ {
+  "name": "ersinkoc/phonebox",
+  "gain": 4116,
+  "stars": 12815,
+  "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+  "language": "JavaScript",
+  "created_at": "2026-11-07"
+ },
+ {
+  "name": "RinDig/icm-architect",
+  "gain": 4102,
+  "stars": 8369,
+  "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+  "language": "Python"
+ },
+ {
+  "name": "microsoft/FreeHand",
+  "gain": 3956,
+  "stars": 5274,
+  "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
+  "language": "Python",
+  "created_at": "2026-11-17"
+ },
+ {
+  "name": "erkamyaman/rust-anything",
+  "gain": 3495,
+  "stars": 14893,
+  "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+  "language": "Rust",
+  "created_at": "2026-11-16"
+ },
+ {
+  "name": "gary23w/f-ck_data_brokers",
+  "gain": 3333,
+  "stars": 4920,
+  "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+  "language": "Python",
+  "created_at": "2026-11-26"
+ },
+ {
+  "name": "alesha-pro/llm.asm",
+  "gain": 3095,
+  "stars": 6543,
+  "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+  "language": "Assembly",
+  "created_at": "2026-11-25"
+ },
+ {
+  "name": "DeadInternetStudios/100x-engineer-skill",
+  "gain": 3042,
+  "stars": 5173,
+  "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+  "language": "JavaScript",
+  "created_at": "2026-11-23"
+ },
+ {
+  "name": "Koimsurai/Arke",
+  "gain": 2977,
+  "stars": 4607,
+  "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+  "language": "Rust",
+  "created_at": "2026-11-08"
+ },
+ {
+  "name": "openai/mcpfs",
+  "gain": 2902,
+  "stars": 2902,
+  "description": "MCP Filesystem Tools",
+  "language": "Rust",
+  "created_at": "2026-12-01"
+ },
+ {
+  "name": "pithings/unkernel",
+  "gain": 2789,
+  "stars": 6756,
+  "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+  "language": "TypeScript",
+  "created_at": "2026-11-12"
+ },
+ {
+  "name": "nexu-io/opengame",
+  "gain": 2750,
+  "stars": 6021,
+  "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+  "language": "TypeScript",
+  "created_at": "2026-11-25"
+ },
+ {
+  "name": "WhiteBr1ck/agy-powertools",
+  "gain": 2455,
+  "stars": 5181,
+  "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+  "language": "JavaScript",
+  "created_at": "2026-11-16"
+ }
+]
