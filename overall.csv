@@ -28,7 +28,7 @@ Rank,Project,Made by,What it does,Language,Total stars,Stars gained since first 
 27,last30days-skill,mvanhorn,"AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a…",Python,80375,12668,2,2026-11-16,https://github.com/mvanhorn/last30days-skill
 28,kiri,libracoder,"A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",Rust,14612,12582,2,2026-11-13,https://github.com/libracoder/kiri
 29,Filee,KnifeLemon,"Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint,…",C#,15641,12533,2,2026-10-18,https://github.com/KnifeLemon/Filee
-30,rust-anything,erkamyaman,"Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript,…",Rust,14577,11921,2,2026-11-18,https://github.com/erkamyaman/rust-anything
+30,rust-anything,erkamyaman,"Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript,…",Rust,14893,12237,2,2026-11-18,https://github.com/erkamyaman/rust-anything
 31,rea-video,JuneYaooo,"Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open…",Python,13890,11309,2,2026-11-06,https://github.com/JuneYaooo/rea-video
 32,claude-mem,thedotmack,"Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it…",TypeScript,115284,11086,2,2026-10-29,https://github.com/thedotmack/claude-mem
 33,solidcraft,tangency-labs,"SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",Rust,13984,10709,2,2026-10-17,https://github.com/tangency-labs/solidcraft
@@ -44,7 +44,7 @@ Rank,Project,Made by,What it does,Language,Total stars,Stars gained since first 
 43,Hookshot,NotRexed,A Native Recompilation Of The Legend Of Zelda: Ocarina Of Time Nintendo Switch 2 Remake,C++,8392,6093,2,2026-11-08,https://github.com/NotRexed/Hookshot
 44,rea,morluto,"Reverse engineer anything with agents, from app behavior down to native binaries.",TypeScript,332113,229268,1,2026-10-14,https://github.com/morluto/rea
 45,skills,mattpocock,Skills for Real Engineers. Straight from my .agents directory.,Shell,340115,33110,1,2026-10-30,https://github.com/mattpocock/skills
-46,Strata,Niko1221,"Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine,…",C++,52961,28707,1,2026-10-14,https://github.com/Niko1221/Strata
+46,Strata,Niko1221,"Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine,…",C++,55845,31591,1,2026-10-14,https://github.com/Niko1221/Strata
 47,CLI-Anything,HKUDS,"""CLI-Anything: Making ALL Software Agent-Native"" -- CLI-Hub:https://clianything.cc/",Python,70700,18491,1,2026-10-14,https://github.com/HKUDS/CLI-Anything
 48,astryx,meta,An open source design system that's fully customizable and agent ready,TypeScript,29439,15316,1,2026-11-07,https://github.com/meta/astryx
 49,VIctory,Marvisak,An attempt at running GTA VI on PC,Rust,14567,14567,1,2026-11-24,https://github.com/Marvisak/VIctory
@@ -70,20 +70,20 @@ Rank,Project,Made by,What it does,Language,Total stars,Stars gained since first 
 69,openidea,l0ng-ai,"The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app:…",TypeScript,9483,7138,1,2026-11-01,https://github.com/l0ng-ai/openidea
 70,graphify,Graphify-Labs,"Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill…",Python,135800,6903,1,2026-10-21,https://github.com/Graphify-Labs/graphify
 71,magpie,yetone,"Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.",Go,19296,6805,1,2026-10-14,https://github.com/yetone/magpie
-72,ai-pose-gallery-zh,anhao,中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊,TypeScript,9126,6525,1,2026-10-29,https://github.com/anhao/ai-pose-gallery-zh
-73,univer,dream-num,"Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into…",TypeScript,31424,6436,1,2026-11-15,https://github.com/dream-num/univer
-74,portwatch-vi,4lwayz,"Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",JavaScript,8635,6425,1,2026-11-24,https://github.com/4lwayz/portwatch-vi
+72,portwatch-vi,4lwayz,"Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",JavaScript,8790,6580,1,2026-11-24,https://github.com/4lwayz/portwatch-vi
+73,ai-pose-gallery-zh,anhao,中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊,TypeScript,9126,6525,1,2026-10-29,https://github.com/anhao/ai-pose-gallery-zh
+74,univer,dream-num,"Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into…",TypeScript,31424,6436,1,2026-11-15,https://github.com/dream-num/univer
 75,modern-web-guidance-src,GoogleChrome,Keep your coding agent up to date with the latest web best practices,TypeScript,7853,6405,1,2026-11-11,https://github.com/GoogleChrome/modern-web-guidance-src
 76,awesome-opus5-5-videos,yihui-dev,A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to…,—,11318,6356,1,2026-10-14,https://github.com/yihui-dev/awesome-opus5-5-videos
 77,everything,HeyPuter,We're rebuilding and open-sourcing the world’s software from scratch.,JavaScript,8092,6211,1,2026-10-17,https://github.com/HeyPuter/everything
 78,SoduWork,mdiri-ai,"The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",JavaScript,8690,6044,1,2026-11-18,https://github.com/mdiri-ai/SoduWork
-79,Wireless-Device-Battery-Monitor,krisgfx9,"Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight…",C++,6393,6014,1,2026-11-18,https://github.com/krisgfx9/Wireless-Device-Battery-Monitor
+79,Wireless-Device-Battery-Monitor,krisgfx9,"Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight…",C++,6565,6014,1,2026-11-18,https://github.com/krisgfx9/Wireless-Device-Battery-Monitor
 80,android-ad-cleaner,rddmwmddr,关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。,Python,8735,5948,1,2026-10-27,https://github.com/rddmwmddr/android-ad-cleaner
 81,opencode,anomalyco,The open source coding agent.,TypeScript,221781,5932,1,2026-10-18,https://github.com/anomalyco/opencode
 82,hyperframes,heygen-com,Write HTML. Render video. Built for agents.,TypeScript,67316,5883,1,2026-10-19,https://github.com/heygen-com/hyperframes
 83,thinkrail,JetBrains,"Vibe code with pi in a lightweight, real IDE that customises itself around the way you work — The Vibe You Need",TypeScript,7134,5760,1,2026-10-26,https://github.com/JetBrains/thinkrail
-84,MacNativeGames,ly05010419,"Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an…",C,7849,5570,1,2026-10-20,https://github.com/ly05010419/MacNativeGames
-85,ung220z-tool,Hut-hzf,ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。,Python,7455,5508,1,2026-11-20,https://github.com/Hut-hzf/ung220z-tool
+84,ung220z-tool,Hut-hzf,ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。,Python,7543,5596,1,2026-11-20,https://github.com/Hut-hzf/ung220z-tool
+85,MacNativeGames,ly05010419,"Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an…",C,7849,5570,1,2026-10-20,https://github.com/ly05010419/MacNativeGames
 86,ub-mode,unclebob,(no description),—,8421,5265,1,2026-10-28,https://github.com/unclebob/ub-mode
 87,elephant-goldfish-model,google,Open-source plugin for designing and reviewing software with agents,Python,20220,5060,1,2026-11-16,https://github.com/google/elephant-goldfish-model
 88,DroidDeck,Droid-Deck,DroidDeck brings the SteamOS experience to Android,Kotlin,13033,5041,1,2026-10-14,https://github.com/Droid-Deck/DroidDeck
@@ -92,10 +92,10 @@ Rank,Project,Made by,What it does,Language,Total stars,Stars gained since first 
 91,free-my-tv,simbasjungles,"A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.",Java,6472,4718,1,2026-10-21,https://github.com/simbasjungles/free-my-tv
 92,bla,qybaihe,"🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR,…",TypeScript,6481,4711,1,2026-11-01,https://github.com/qybaihe/bla
 93,rune,anomalyco,Rune: Native UI framework,Rust,7672,4638,1,2026-11-07,https://github.com/anomalyco/rune
-94,lemo-opuscar,lemomo-ai,"A toolbox of film styles made in code for Claude Code: 59 ready to use, and your own. Each style is a style prompt plus…",JavaScript,6906,4618,1,2026-10-14,https://github.com/lemomo-ai/lemo-opuscar
-95,replica-skill,Jakeschincariol,"Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its…",Python,6884,4365,1,2026-10-14,https://github.com/Jakeschincariol/replica-skill
-96,llm.asm,alesha-pro,"Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI…",Python,6278,4354,1,2026-11-27,https://github.com/alesha-pro/llm.asm
+94,llm.asm,alesha-pro,"Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI…",Python,6543,4619,1,2026-11-27,https://github.com/alesha-pro/llm.asm
+95,lemo-opuscar,lemomo-ai,"A toolbox of film styles made in code for Claude Code: 59 ready to use, and your own. Each style is a style prompt plus…",JavaScript,6906,4618,1,2026-10-14,https://github.com/lemomo-ai/lemo-opuscar
+96,replica-skill,Jakeschincariol,"Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its…",Python,6884,4365,1,2026-10-14,https://github.com/Jakeschincariol/replica-skill
 97,scientific-agent-skills,K-Dense-AI,"Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide.…",Python,52838,4310,1,2026-10-14,https://github.com/K-Dense-AI/scientific-agent-skills
 98,iFixAi,ifixai-ai,"Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI…",Python,28077,4252,1,2026-10-14,https://github.com/ifixai-ai/iFixAi
 99,VIctory-Belobug-AMD,Belobug,(no description),Rust,4085,4085,1,2026-11-26,https://github.com/Belobug/VIctory-Belobug-AMD
-100,opengame,nexu-io,"The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex,…",TypeScript,5767,4053,1,2026-11-27,https://github.com/nexu-io/opengame
+100,opengame,nexu-io,"The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex,…",TypeScript,6021,4070,1,2026-11-27,https://github.com/nexu-io/opengame
