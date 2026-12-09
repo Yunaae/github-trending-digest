@@ -3,27 +3,27 @@ December 2026,1,orca,stablyai,"Orca lets you run a fleet of bots with your own s
 December 2026,2,VoiceStudio,debpalash,"VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing,…",Python,36097,124000,https://github.com/debpalash/VoiceStudio
 December 2026,3,Strata,Niko1221,Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports…,C++,24971,55845,https://github.com/Niko1221/Strata
 December 2026,4,skills,mattpocock,Skills for Real Engineers. Straight from my .agents directory.,Shell,19706,340115,https://github.com/mattpocock/skills
-December 2026,5,sculta,wrong-nebula,"A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",Rust,13661,13661,https://github.com/wrong-nebula/sculta
-December 2026,6,larp,larpcity,larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game…,HLSL,11380,11380,https://github.com/larpcity/larp
+December 2026,5,sculta,wrong-nebula,"A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",Rust,15522,15522,https://github.com/wrong-nebula/sculta
+December 2026,6,larp,larpcity,larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game…,HLSL,13824,13824,https://github.com/larpcity/larp
 December 2026,7,forma,wrong-nebula,"A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",Rust,10793,10793,https://github.com/wrong-nebula/forma
 December 2026,8,free-claude-code,Alishahryar1,"Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from…",Python,8033,76967,https://github.com/Alishahryar1/free-claude-code
 December 2026,9,Claude-BugHunter,elementalsouls,"A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681…",Python,7983,36265,https://github.com/elementalsouls/Claude-BugHunter
-December 2026,10,FreeHand,microsoft,"An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages…",Python,6373,7691,https://github.com/microsoft/FreeHand
-December 2026,11,awesome-design-md,VoltAgent,A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding…,—,5939,136717,https://github.com/VoltAgent/awesome-design-md
-December 2026,12,icm-architect,RinDig,"Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or…",Python,5806,9816,https://github.com/RinDig/icm-architect
-December 2026,13,superpowers,obra,An agentic skills framework & software development methodology that works.,Shell,5642,334387,https://github.com/obra/superpowers
-December 2026,14,WSM,mxhm11cr,"Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",C++,5630,5630,https://github.com/mxhm11cr/WSM
-December 2026,15,ruflo,ruvnet,"🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build…",TypeScript,5226,83289,https://github.com/ruvnet/ruflo
-December 2026,16,diagram-design,cathrynlavery,"Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram…",HTML,4658,80303,https://github.com/cathrynlavery/diagram-design
-December 2026,17,chrome-devtools-mcp,ChromeDevTools,Chrome DevTools for coding agents,TypeScript,4652,62122,https://github.com/ChromeDevTools/chrome-devtools-mcp
-December 2026,18,openui,thesysdev,The Open Standard for Generative UI,TypeScript,4512,21343,https://github.com/thesysdev/openui
-December 2026,19,larp,gamingwithhomie,larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game…,HLSL,4258,4258,https://github.com/gamingwithhomie/larp
-December 2026,20,last30days-skill,mvanhorn,"The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN,…",Python,4233,81866,https://github.com/mvanhorn/last30days-skill
-December 2026,21,autoclip,zhouxiaoka,"AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源…",Python,4162,22986,https://github.com/zhouxiaoka/autoclip
-December 2026,22,phonebox,ersinkoc,"Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124…",JavaScript,4116,12815,https://github.com/ersinkoc/phonebox
-December 2026,23,rust-anything,erkamyaman,"Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript,…",Rust,3495,15198,https://github.com/erkamyaman/rust-anything
-December 2026,24,Game-Anything,HKUDS,Game-Anything: Play Games. Learn Anything,JavaScript,3434,3434,https://github.com/HKUDS/Game-Anything
-December 2026,25,f-ck_data_brokers,gary23w,"f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on…",Python,3333,5021,https://github.com/gary23w/f-ck_data_brokers
+December 2026,10,FreeHand,microsoft,"An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages…",Python,7859,9177,https://github.com/microsoft/FreeHand
+December 2026,11,WSM,mxhm11cr,"Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",C++,6434,6434,https://github.com/mxhm11cr/WSM
+December 2026,12,awesome-design-md,VoltAgent,A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding…,—,5939,136717,https://github.com/VoltAgent/awesome-design-md
+December 2026,13,icm-architect,RinDig,"Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or…",Python,5806,9816,https://github.com/RinDig/icm-architect
+December 2026,14,ruflo,ruvnet,"🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build…",TypeScript,5677,83740,https://github.com/ruvnet/ruflo
+December 2026,15,superpowers,obra,An agentic skills framework & software development methodology that works.,Shell,5642,334387,https://github.com/obra/superpowers
+December 2026,16,context-mode,mksglu,"Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search,…",JavaScript,4947,35321,https://github.com/mksglu/context-mode
+December 2026,17,diagram-design,cathrynlavery,"Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram…",HTML,4658,80303,https://github.com/cathrynlavery/diagram-design
+December 2026,18,chrome-devtools-mcp,ChromeDevTools,Chrome DevTools for coding agents,TypeScript,4652,62122,https://github.com/ChromeDevTools/chrome-devtools-mcp
+December 2026,19,openui,thesysdev,The Open Standard for Generative UI,TypeScript,4512,21343,https://github.com/thesysdev/openui
+December 2026,20,Game-Anything,HKUDS,Game-Anything: Play Games. Learn Anything,JavaScript,4493,4493,https://github.com/HKUDS/Game-Anything
+December 2026,21,larp,gamingwithhomie,larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game…,HLSL,4258,4258,https://github.com/gamingwithhomie/larp
+December 2026,22,last30days-skill,mvanhorn,"The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN,…",Python,4233,81866,https://github.com/mvanhorn/last30days-skill
+December 2026,23,autoclip,zhouxiaoka,"AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源…",Python,4162,22986,https://github.com/zhouxiaoka/autoclip
+December 2026,24,phonebox,ersinkoc,"Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124…",JavaScript,4116,12815,https://github.com/ersinkoc/phonebox
+December 2026,25,magnitude,magnitudedev,"Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs.…",Rust,4027,14532,https://github.com/magnitudedev/magnitude
 November 2026,1,craft-anything,storytold,"Craft Anything: understand how any software works, and craft your own.",Rust,42872,45509,https://github.com/storytold/craft-anything
 November 2026,2,dsh-Go,ccch1mneyyy,dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。,Dart,27517,30680,https://github.com/ccch1mneyyy/dsh-Go
 November 2026,3,Leonida,ItsNotRexed,Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6,Python,23867,23867,https://github.com/ItsNotRexed/Leonida
