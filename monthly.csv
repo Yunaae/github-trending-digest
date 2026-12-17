@@ -4,26 +4,26 @@ December 2026,2,hyperframes,heygen-com,Write HTML. Render video. Built for agent
 December 2026,3,ponytail,DietrichGebert,Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.,JavaScript,37467,211755,https://github.com/DietrichGebert/ponytail
 December 2026,4,VoiceStudio,debpalash,"VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing,…",Python,36097,124000,https://github.com/debpalash/VoiceStudio
 December 2026,5,Strata,Niko1221,Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports…,C++,32734,63608,https://github.com/Niko1221/Strata
-December 2026,6,sculta,wrong-nebula,"A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling,…",Rust,29616,29616,https://github.com/wrong-nebula/sculta
-December 2026,7,skills,mattpocock,Skills for Real Engineers. Straight from my .agents directory.,Shell,28868,349277,https://github.com/mattpocock/skills
-December 2026,8,security-audit-skill,cloudflare,"A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",JavaScript,19213,86910,https://github.com/cloudflare/security-audit-skill
-December 2026,9,larp,larpcity,LarpCity main repository.,HLSL,16984,16984,https://github.com/larpcity/larp
-December 2026,10,freefall,walidboulanouar,"The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any…",Python,15833,15833,https://github.com/walidboulanouar/freefall
-December 2026,11,iDroid,tiann,Open an app. You're in iOS.,C++,14585,14585,https://github.com/tiann/iDroid
-December 2026,12,vodka,skuza-oss,VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community:…,HLSL,12143,12143,https://github.com/skuza-oss/vodka
+December 2026,6,sculta,wrong-nebula,"A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling,…",Rust,30741,30741,https://github.com/wrong-nebula/sculta
+December 2026,7,skills,mattpocock,Skills for Real Engineers. Straight from my .agents directory.,Shell,29861,350270,https://github.com/mattpocock/skills
+December 2026,8,freefall,walidboulanouar,"The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any…",Python,22848,22848,https://github.com/walidboulanouar/freefall
+December 2026,9,security-audit-skill,cloudflare,"A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",JavaScript,19213,86910,https://github.com/cloudflare/security-audit-skill
+December 2026,10,larp,larpcity,LarpCity main repository.,HLSL,16984,16984,https://github.com/larpcity/larp
+December 2026,11,iDroid,tiann,Open an app. You're in iOS.,C++,15101,15101,https://github.com/tiann/iDroid
+December 2026,12,vodka,skuza-oss,VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community:…,HLSL,12839,12839,https://github.com/skuza-oss/vodka
 December 2026,13,FreeHand,microsoft,"The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back.…",Python,11203,12521,https://github.com/microsoft/FreeHand
 December 2026,14,free-claude-code,Alishahryar1,"Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from…",Python,11059,79993,https://github.com/Alishahryar1/free-claude-code
-December 2026,15,forma,wrong-nebula,"A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",Rust,10793,10793,https://github.com/wrong-nebula/forma
-December 2026,16,Decepticon,BitterSecurity,Autonomous Hacking Agent for Red Team,Python,9919,17447,https://github.com/BitterSecurity/Decepticon
-December 2026,17,context-mode,mksglu,"Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search,…",JavaScript,9916,40290,https://github.com/mksglu/context-mode
-December 2026,18,rscode,rokartur,"Visual Studio Code, rebuilt in Rust",Rust,9884,11544,https://github.com/rokartur/rscode
-December 2026,19,horizon,horizon-rust,Minecraft 26.3 rewritten in Rust.,Rust,9110,14627,https://github.com/horizon-rust/horizon
-December 2026,20,tailremote,LewisOrton,"The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over…",C,8653,8653,https://github.com/LewisOrton/tailremote
-December 2026,21,magnitude,magnitudedev,"Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs.…",Rust,8440,19715,https://github.com/magnitudedev/magnitude
-December 2026,22,hindsight,hindsightai,Hindsight: Agent Memory That Learns,Python,8313,73312,https://github.com/hindsightai/hindsight
-December 2026,23,Game-Anything,HKUDS,Game-Anything: Play Games. Learn Anything,JavaScript,8000,8000,https://github.com/HKUDS/Game-Anything
-December 2026,24,Claude-BugHunter,elementalsouls,"A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681…",Python,7983,36265,https://github.com/elementalsouls/Claude-BugHunter
-December 2026,25,WSM,mxhm11cr,"Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is…",C++,7577,7577,https://github.com/mxhm11cr/WSM
+December 2026,15,Decepticon,BitterSecurity,Autonomous Hacking Agent for Red Team,Python,11054,18582,https://github.com/BitterSecurity/Decepticon
+December 2026,16,forma,wrong-nebula,"A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",Rust,10793,10793,https://github.com/wrong-nebula/forma
+December 2026,17,rscode,rokartur,"Visual Studio Code, rebuilt in Rust",Rust,10635,12295,https://github.com/rokartur/rscode
+December 2026,18,context-mode,mksglu,"Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search,…",JavaScript,9916,40290,https://github.com/mksglu/context-mode
+December 2026,19,tailremote,LewisOrton,"The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over…",C,9551,9551,https://github.com/LewisOrton/tailremote
+December 2026,20,horizon,horizon-rust,Minecraft 26.3 rewritten in Rust.,Rust,9110,14627,https://github.com/horizon-rust/horizon
+December 2026,21,superpowers,obra,An agentic skills framework & software development methodology that works.,Shell,8903,339453,https://github.com/obra/superpowers
+December 2026,22,magnitude,magnitudedev,"Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs.…",Rust,8440,19715,https://github.com/magnitudedev/magnitude
+December 2026,23,hindsight,hindsightai,Hindsight: Agent Memory That Learns,Python,8313,73312,https://github.com/hindsightai/hindsight
+December 2026,24,Game-Anything,HKUDS,Game-Anything: Play Games. Learn Anything,JavaScript,8144,8144,https://github.com/HKUDS/Game-Anything
+December 2026,25,Claude-BugHunter,elementalsouls,"A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681…",Python,7983,36265,https://github.com/elementalsouls/Claude-BugHunter
 November 2026,1,craft-anything,storytold,"Craft Anything: understand how any software works, and craft your own.",Rust,42872,45509,https://github.com/storytold/craft-anything
 November 2026,2,dsh-Go,ccch1mneyyy,dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。,Dart,27517,30680,https://github.com/ccch1mneyyy/dsh-Go
 November 2026,3,Leonida,ItsNotRexed,Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6,Python,23867,23867,https://github.com/ItsNotRexed/Leonida
