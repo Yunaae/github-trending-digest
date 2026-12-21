@@ -1,0 +1,196 @@
+[
+ {
+  "name": "walidboulanouar/freefall",
+  "gain": 37729,
+  "stars": 37729,
+  "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+  "language": "Python",
+  "created_at": "2026-12-15"
+ },
+ {
+  "name": "anthropics/rattle",
+  "gain": 28189,
+  "stars": 28189,
+  "language": "Rust",
+  "created_at": "2026-12-17"
+ },
+ {
+  "name": "the-shop/mitnc",
+  "gain": 18031,
+  "stars": 18031,
+  "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+  "created_at": "2026-12-19"
+ },
+ {
+  "name": "wrong-nebula/sculta",
+  "gain": 11727,
+  "stars": 34862,
+  "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+  "language": "Rust",
+  "created_at": "2026-12-02"
+ },
+ {
+  "name": "Ray-lea/Argus",
+  "gain": 11319,
+  "stars": 30650,
+  "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+  "language": "Rust"
+ },
+ {
+  "name": "rokartur/rscode",
+  "gain": 10135,
+  "stars": 14392,
+  "description": "Visual Studio Code, rebuilt in Rust",
+  "language": "Rust",
+  "created_at": "2026-11-25"
+ },
+ {
+  "name": "twobirdsfly/Hentai-Park",
+  "gain": 10070,
+  "stars": 23338,
+  "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+  "language": "TypeScript"
+ },
+ {
+  "name": "BitterSecurity/Decepticon",
+  "gain": 9491,
+  "stars": 21601,
+  "description": "Autonomous Hacking Agent for Red Team",
+  "language": "Python"
+ },
+ {
+  "name": "skuza-oss/vodka",
+  "gain": 8931,
+  "stars": 16774,
+  "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+  "language": "HLSL",
+  "created_at": "2026-12-06"
+ },
+ {
+  "name": "jonathanmuller/NoModem",
+  "gain": 8753,
+  "stars": 8753,
+  "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+  "language": "C",
+  "created_at": "2026-12-17"
+ },
+ {
+  "name": "LewisOrton/tailremote",
+  "gain": 7809,
+  "stars": 12748,
+  "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+  "language": "C",
+  "created_at": "2026-12-02"
+ },
+ {
+  "name": "mattpocock/skills",
+  "gain": 7773,
+  "stars": 354458,
+  "description": "Skills for Real Engineers. Straight from my .agents directory.",
+  "language": "Shell"
+ },
+ {
+  "name": "saadkamal/opensky",
+  "gain": 6895,
+  "stars": 6895,
+  "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+  "language": "JavaScript",
+  "created_at": "2026-12-14"
+ },
+ {
+  "name": "tiann/iDroid",
+  "gain": 6697,
+  "stars": 18081,
+  "description": "Open an app. You're in iOS.",
+  "language": "C++",
+  "created_at": "2026-12-09"
+ },
+ {
+  "name": "azakhary/humanoit",
+  "gain": 5952,
+  "stars": 5952,
+  "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+  "language": "JavaScript",
+  "created_at": "2026-12-15"
+ },
+ {
+  "name": "gary23w/f-ck_data_brokers",
+  "gain": 5177,
+  "stars": 11124,
+  "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+  "language": "Python",
+  "created_at": "2026-11-26"
+ },
+ {
+  "name": "ACE-Music/ACE-Music-V1-Flash",
+  "gain": 5125,
+  "stars": 7028,
+  "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+  "language": "Python",
+  "created_at": "2026-12-11"
+ },
+ {
+  "name": "lymvista/DeskDive",
+  "gain": 4793,
+  "stars": 4793,
+  "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+  "language": "Rust",
+  "created_at": "2026-12-15"
+ },
+ {
+  "name": "Bndrwe/bob",
+  "gain": 2664,
+  "stars": 2664,
+  "description": "3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies.",
+  "language": "Python",
+  "created_at": "2026-12-18"
+ },
+ {
+  "name": "SirilLM/siri-llm",
+  "gain": 2460,
+  "stars": 2460,
+  "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+  "language": "JavaScript",
+  "created_at": "2026-12-16"
+ },
+ {
+  "name": "doorlessai/explainer-video",
+  "gain": 2325,
+  "stars": 4809,
+  "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+  "language": "HTML",
+  "created_at": "2026-12-06"
+ },
+ {
+  "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+  "gain": 2235,
+  "stars": 2235,
+  "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+  "language": "C++",
+  "created_at": "2026-12-16"
+ },
+ {
+  "name": "emberian/swarmholler",
+  "gain": 2202,
+  "stars": 2202,
+  "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+  "language": "Python",
+  "created_at": "2026-12-16"
+ },
+ {
+  "name": "51bodila/all-uncensored-ai",
+  "gain": 2147,
+  "stars": 8318,
+  "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+  "language": "Python",
+  "created_at": "2026-12-10"
+ },
+ {
+  "name": "clipy-recorder/clipy",
+  "gain": 2135,
+  "stars": 4816,
+  "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+  "language": "Rust",
+  "created_at": "2026-11-22"
+ }
+]

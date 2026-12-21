@@ -5,7 +5,7 @@ December 2026,3,hyperframes,heygen-com,Write HTML. Render video. Built for agent
 December 2026,4,freefall,walidboulanouar,"The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any…",Python,37729,37729,https://github.com/walidboulanouar/freefall
 December 2026,5,ponytail,DietrichGebert,Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.,JavaScript,37467,211755,https://github.com/DietrichGebert/ponytail
 December 2026,6,sculta,wrong-nebula,"A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling,…",Rust,34862,34862,https://github.com/wrong-nebula/sculta
-December 2026,7,skills,mattpocock,Skills for Real Engineers. Straight from my .agents directory.,Shell,33019,353428,https://github.com/mattpocock/skills
+December 2026,7,skills,mattpocock,Skills for Real Engineers. Straight from my .agents directory.,Shell,34049,354458,https://github.com/mattpocock/skills
 December 2026,8,Strata,Niko1221,Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports…,C++,32734,63608,https://github.com/Niko1221/Strata
 December 2026,9,rattle,anthropics,(no description),Rust,28189,28189,https://github.com/anthropics/rattle
 December 2026,10,ECC,affaan-m,"The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development…",JavaScript,19885,326049,https://github.com/affaan-m/ECC
@@ -14,16 +14,16 @@ December 2026,12,iDroid,tiann,Open an app. You're in iOS.,C++,18081,18081,https:
 December 2026,13,mitnc,the-shop,"MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",—,18031,18031,https://github.com/the-shop/mitnc
 December 2026,14,larp,larpcity,LarpCity main repository.,HLSL,16984,16984,https://github.com/larpcity/larp
 December 2026,15,vodka,skuza-oss,VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community:…,HLSL,16774,16774,https://github.com/skuza-oss/vodka
-December 2026,16,tailremote,LewisOrton,"The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over…",C,12748,12748,https://github.com/LewisOrton/tailremote
-December 2026,17,rscode,rokartur,"Visual Studio Code, rebuilt in Rust",Rust,12732,14392,https://github.com/rokartur/rscode
-December 2026,18,FreeHand,microsoft,"The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back.…",Python,11203,12521,https://github.com/microsoft/FreeHand
-December 2026,19,free-claude-code,Alishahryar1,"Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from…",Python,11059,79993,https://github.com/Alishahryar1/free-claude-code
-December 2026,20,Decepticon,BitterSecurity,Autonomous Hacking Agent for Red Team,Python,11054,18582,https://github.com/BitterSecurity/Decepticon
-December 2026,21,forma,wrong-nebula,"A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",Rust,10793,10793,https://github.com/wrong-nebula/forma
-December 2026,22,context-mode,mksglu,"Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search,…",JavaScript,9916,40290,https://github.com/mksglu/context-mode
-December 2026,23,superpowers,obra,An agentic skills framework & software development methodology that works.,Shell,9568,340118,https://github.com/obra/superpowers
-December 2026,24,horizon,horizon-rust,Minecraft 26.3 rewritten in Rust.,Rust,9110,14627,https://github.com/horizon-rust/horizon
-December 2026,25,Game-Anything,HKUDS,Game-Anything: Play Games. Learn Anything,JavaScript,8805,8805,https://github.com/HKUDS/Game-Anything
+December 2026,16,Decepticon,BitterSecurity,Autonomous Hacking Agent for Red Team,Python,14073,21601,https://github.com/BitterSecurity/Decepticon
+December 2026,17,Hentai-Park,twobirdsfly,"跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos,…",TypeScript,13632,23338,https://github.com/twobirdsfly/Hentai-Park
+December 2026,18,tailremote,LewisOrton,"The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over…",C,12748,12748,https://github.com/LewisOrton/tailremote
+December 2026,19,rscode,rokartur,"Visual Studio Code, rebuilt in Rust",Rust,12732,14392,https://github.com/rokartur/rscode
+December 2026,20,Argus,Ray-lea,"现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",Rust,11319,30650,https://github.com/Ray-lea/Argus
+December 2026,21,FreeHand,microsoft,"The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back.…",Python,11203,12521,https://github.com/microsoft/FreeHand
+December 2026,22,free-claude-code,Alishahryar1,"Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from…",Python,11059,79993,https://github.com/Alishahryar1/free-claude-code
+December 2026,23,forma,wrong-nebula,"A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",Rust,10793,10793,https://github.com/wrong-nebula/forma
+December 2026,24,context-mode,mksglu,"Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search,…",JavaScript,9916,40290,https://github.com/mksglu/context-mode
+December 2026,25,superpowers,obra,An agentic skills framework & software development methodology that works.,Shell,9568,340118,https://github.com/obra/superpowers
 November 2026,1,craft-anything,storytold,"Craft Anything: understand how any software works, and craft your own.",Rust,42872,45509,https://github.com/storytold/craft-anything
 November 2026,2,dsh-Go,ccch1mneyyy,dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。,Dart,27517,30680,https://github.com/ccch1mneyyy/dsh-Go
 November 2026,3,Leonida,ItsNotRexed,Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6,Python,23867,23867,https://github.com/ItsNotRexed/Leonida
