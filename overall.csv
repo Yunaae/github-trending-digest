@@ -8,7 +8,7 @@ Rank,Project,Made by,What it does,Language,Total stars,Stars gained since first 
 7,Strata,Niko1221,Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports…,C++,63608,39354,3,2026-10-14,https://github.com/Niko1221/Strata
 8,Claude-BugHunter,elementalsouls,"A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681…",Python,36265,27810,3,2026-11-17,https://github.com/elementalsouls/Claude-BugHunter
 9,dsh-Go,ccch1mneyyy,dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。,Dart,30680,27517,3,2026-10-31,https://github.com/ccch1mneyyy/dsh-Go
-10,sculta,wrong-nebula,"A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling,…",Rust,34862,22393,3,2026-12-07,https://github.com/wrong-nebula/sculta
+10,sculta,wrong-nebula,"A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling,…",Rust,35745,23276,3,2026-12-07,https://github.com/wrong-nebula/sculta
 11,diagram-design,cathrynlavery,"Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram…",HTML,80303,22121,3,2026-10-19,https://github.com/cathrynlavery/diagram-design
 12,dsh-superagent-prototype,deepseek-ai,Towards a More Autonomous Agent System,TypeScript,24812,19564,3,2026-11-01,https://github.com/deepseek-ai/dsh-superagent-prototype
 13,anatomy,wheresryan22,"An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems.…",JavaScript,25430,16240,3,2026-10-14,https://github.com/wheresryan22/anatomy
@@ -18,25 +18,25 @@ Rank,Project,Made by,What it does,Language,Total stars,Stars gained since first 
 17,nxnative,seedds,"Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE…",Python,14704,12494,3,2026-10-23,https://github.com/seedds/nxnative
 18,HGhub,Minireel,Plug-in media player,Rust,12558,10622,3,2026-11-07,https://github.com/Minireel/HGhub
 19,phonebox,ersinkoc,"Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124…",JavaScript,12815,10438,3,2026-11-17,https://github.com/ersinkoc/phonebox
-20,f-ck_data_brokers,gary23w,"f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on…",Python,11124,9537,3,2026-11-29,https://github.com/gary23w/f-ck_data_brokers
+20,f-ck_data_brokers,gary23w,"f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on…",Python,11296,9709,3,2026-11-29,https://github.com/gary23w/f-ck_data_brokers
 21,VoiceStudio,debpalash,"VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing,…",Python,132496,67458,2,2026-10-14,https://github.com/debpalash/VoiceStudio
 22,skills,mattpocock,Skills for Real Engineers. Straight from my .agents directory.,Shell,354458,47453,2,2026-10-30,https://github.com/mattpocock/skills
 23,ECC,affaan-m,"The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development…",JavaScript,326049,45248,2,2026-10-16,https://github.com/affaan-m/ECC
-24,Leonida,ItsNotRexed,Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6,Python,23867,23867,2,2026-11-22,https://github.com/ItsNotRexed/Leonida
-25,dsh-our-free-model,Ebony-Vinyl,在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this…,JavaScript,38097,22589,2,2026-10-14,https://github.com/Ebony-Vinyl/dsh-our-free-model
-26,DeepInfer,deepseek-ai,"DeepInfer: High-performance, large-scale inference framework for DeepSeek models",Python,26003,21795,2,2026-10-20,https://github.com/deepseek-ai/DeepInfer
-27,t3code,pingdotgg,(no description),TypeScript,53673,21401,2,2026-10-30,https://github.com/pingdotgg/t3code
-28,harness2,google-research,(no description),Python,22586,20115,2,2026-10-18,https://github.com/google-research/harness2
+24,harness2,google-research,(no description),Python,32012,29541,2,2026-10-18,https://github.com/google-research/harness2
+25,Leonida,ItsNotRexed,Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6,Python,23867,23867,2,2026-11-22,https://github.com/ItsNotRexed/Leonida
+26,dsh-our-free-model,Ebony-Vinyl,在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this…,JavaScript,38097,22589,2,2026-10-14,https://github.com/Ebony-Vinyl/dsh-our-free-model
+27,DeepInfer,deepseek-ai,"DeepInfer: High-performance, large-scale inference framework for DeepSeek models",Python,26003,21795,2,2026-10-20,https://github.com/deepseek-ai/DeepInfer
+28,t3code,pingdotgg,(no description),TypeScript,53673,21401,2,2026-10-30,https://github.com/pingdotgg/t3code
 29,hallmark,Nutlope,"Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",CSS,51585,18881,2,2026-10-25,https://github.com/Nutlope/hallmark
 30,misterdownloadmanager,anefzaoui,"misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for…",Rust,18846,15653,2,2026-11-09,https://github.com/anefzaoui/misterdownloadmanager
 31,photocraft,storytold,"PhotoCraft: An open-source, photo editor written by scratch in pure Rust",Rust,74627,14841,2,2026-10-14,https://github.com/storytold/photocraft
-32,ai-job-search,MadsLorentzen,"The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor…",Python,61993,13840,2,2026-10-17,https://github.com/MadsLorentzen/ai-job-search
-33,sherlock,sherlock-project,Hunt down social media accounts by username across social networks,Python,113000,13649,2,2026-11-07,https://github.com/sherlock-project/sherlock
-34,firecrawl,firecrawl,"Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",TypeScript,216478,13635,2,2026-11-19,https://github.com/firecrawl/firecrawl
-35,Hentai-Park,twobirdsfly,"跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos,…",TypeScript,23338,13632,2,2026-12-12,https://github.com/twobirdsfly/Hentai-Park
-36,iDroid,tiann,Open an app. You're in iOS.,C++,18081,13505,2,2026-12-10,https://github.com/tiann/iDroid
-37,vodka,skuza-oss,VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community:…,HLSL,16774,13445,2,2026-12-11,https://github.com/skuza-oss/vodka
-38,rscode,rokartur,"Visual Studio Code, rebuilt in Rust",Rust,14392,12732,2,2026-12-11,https://github.com/rokartur/rscode
+32,vodka,skuza-oss,VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community:…,HLSL,17718,14389,2,2026-12-11,https://github.com/skuza-oss/vodka
+33,iDroid,tiann,Open an app. You're in iOS.,C++,18533,13957,2,2026-12-10,https://github.com/tiann/iDroid
+34,ai-job-search,MadsLorentzen,"The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor…",Python,61993,13840,2,2026-10-17,https://github.com/MadsLorentzen/ai-job-search
+35,sherlock,sherlock-project,Hunt down social media accounts by username across social networks,Python,113000,13649,2,2026-11-07,https://github.com/sherlock-project/sherlock
+36,firecrawl,firecrawl,"Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",TypeScript,216478,13635,2,2026-11-19,https://github.com/firecrawl/firecrawl
+37,Hentai-Park,twobirdsfly,"跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos,…",TypeScript,23338,13632,2,2026-12-12,https://github.com/twobirdsfly/Hentai-Park
+38,rscode,rokartur,"Visual Studio Code, rebuilt in Rust",Rust,14727,13067,2,2026-12-11,https://github.com/rokartur/rscode
 39,kiri,libracoder,"A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",Rust,14612,12582,2,2026-11-13,https://github.com/libracoder/kiri
 40,Filee,KnifeLemon,"Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint,…",C#,15641,12533,2,2026-10-18,https://github.com/KnifeLemon/Filee
 41,autoclip,zhouxiaoka,"AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源…",Python,22986,12007,2,2026-11-19,https://github.com/zhouxiaoka/autoclip
@@ -49,22 +49,22 @@ Rank,Project,Made by,What it does,Language,Total stars,Stars gained since first 
 48,larp,larpcity,LarpCity main repository.,HLSL,16984,8587,2,2026-12-07,https://github.com/larpcity/larp
 49,Mika,wangzan101,An on-device AI agent for Android that operates apps and the web to get things done for you.,Kotlin,10122,8019,2,2026-10-31,https://github.com/wangzan101/Mika
 50,pixelfx,patch-gg,"244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",JavaScript,9722,7718,2,2026-11-01,https://github.com/patch-gg/pixelfx
-51,llm.asm,alesha-pro,"Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090…",Assembly,9304,7380,2,2026-11-27,https://github.com/alesha-pro/llm.asm
+51,llm.asm,alesha-pro,"Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090…",Assembly,9373,7449,2,2026-11-27,https://github.com/alesha-pro/llm.asm
 52,apkstart,RoutineMiku,Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时,JavaScript,10071,7324,2,2026-11-14,https://github.com/RoutineMiku/apkstart
 53,Lichii,zortos293,VERY experimental Nintendo Switch 2 emulator,C++,10421,7305,2,2026-11-06,https://github.com/zortos293/Lichii
 54,Claude-Cage,Lee-xeo,Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。,Go,9379,7007,2,2026-11-11,https://github.com/Lee-xeo/Claude-Cage
-55,all-uncensored-ai,51bodila,"Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs…",Python,8318,6634,2,2026-12-11,https://github.com/51bodila/all-uncensored-ai
+55,all-uncensored-ai,51bodila,"Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs…",Python,8387,6634,2,2026-12-11,https://github.com/51bodila/all-uncensored-ai
 56,totk-pc-recomp,valentderah,"Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan…",C,8375,6324,2,2026-10-31,https://github.com/valentderah/totk-pc-recomp
 57,Hookshot,NotRexed,A Native Recompilation Of The Legend Of Zelda: Ocarina Of Time Nintendo Switch 2 Remake,C++,8392,6093,2,2026-11-08,https://github.com/NotRexed/Hookshot
-58,WSM,mxhm11cr,"Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is…",C++,8138,5672,2,2026-12-04,https://github.com/mxhm11cr/WSM
-59,opengame,nexu-io,"The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex,…",TypeScript,7374,5423,2,2026-11-27,https://github.com/nexu-io/opengame
-60,ACE-Music-V1-Flash,ACE-Music,"ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language…",Python,7028,5125,2,2026-12-13,https://github.com/ACE-Music/ACE-Music-V1-Flash
+58,WSM,mxhm11cr,"Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is…",C++,8214,5748,2,2026-12-04,https://github.com/mxhm11cr/WSM
+59,ACE-Music-V1-Flash,ACE-Music,"ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language…",Python,7610,5707,2,2026-12-13,https://github.com/ACE-Music/ACE-Music-V1-Flash
+60,opengame,nexu-io,"The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex,…",TypeScript,7448,5497,2,2026-11-27,https://github.com/nexu-io/opengame
 61,rea,morluto,"Reverse engineer anything with agents, from app behavior down to native binaries.",TypeScript,332113,229268,1,2026-10-14,https://github.com/morluto/rea
 62,hyperframes,heygen-com,Write HTML. Render video. Built for agents.,TypeScript,108137,40821,1,2026-10-19,https://github.com/heygen-com/hyperframes
-63,freefall,walidboulanouar,"The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any…",Python,37729,37729,1,2026-12-16,https://github.com/walidboulanouar/freefall
-64,rattle,anthropics,(no description),Rust,28189,28189,1,2026-12-19,https://github.com/anthropics/rattle
+63,freefall,walidboulanouar,"The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any…",Python,39513,37729,1,2026-12-16,https://github.com/walidboulanouar/freefall
+64,rattle,anthropics,(no description),Rust,30918,28189,1,2026-12-19,https://github.com/anthropics/rattle
 65,CLI-Anything,HKUDS,"""CLI-Anything: Making ALL Software Agent-Native"" -- CLI-Hub:https://clianything.cc/",Python,70700,18491,1,2026-10-14,https://github.com/HKUDS/CLI-Anything
-66,mitnc,the-shop,"MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",—,18031,18031,1,2026-12-20,https://github.com/the-shop/mitnc
+66,mitnc,the-shop,"MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",—,21218,18031,1,2026-12-20,https://github.com/the-shop/mitnc
 67,astryx,meta,An open source design system that's fully customizable and agent ready,TypeScript,29439,15316,1,2026-11-07,https://github.com/meta/astryx
 68,VIctory,Marvisak,An attempt at running GTA VI on PC,Rust,14567,14567,1,2026-11-24,https://github.com/Marvisak/VIctory
 69,AnyPS5,boykopovar,Tool for automatic PS5 executables porting to Linux and Windows,C++,43947,14224,1,2026-10-19,https://github.com/boykopovar/AnyPS5
@@ -81,12 +81,12 @@ Rank,Project,Made by,What it does,Language,Total stars,Stars gained since first 
 80,minimind,jingyaogong,🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.,Python,75417,9678,1,2026-11-17,https://github.com/jingyaogong/minimind
 81,auto-ontology,NVIDIA,"Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables…",Python,10918,9327,1,2026-11-04,https://github.com/NVIDIA/auto-ontology
 82,DeepTutor,HKUDS,DeepTutor: Lifelong Personalized Tutoring.https://deeptutor.info/.,Python,52238,9206,1,2026-10-27,https://github.com/HKUDS/DeepTutor
-83,NoModem,jonathanmuller,"LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM,…",C,8753,8753,1,2026-12-19,https://github.com/jonathanmuller/NoModem
+83,NoModem,jonathanmuller,"LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM,…",C,10263,8753,1,2026-12-19,https://github.com/jonathanmuller/NoModem
 84,magnitude,magnitudedev,"Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs.…",Rust,19715,8440,1,2026-12-07,https://github.com/magnitudedev/magnitude
 85,Scrapling,D4Vinci,"🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy,…",Python,100402,8342,1,2026-11-02,https://github.com/D4Vinci/Scrapling
-86,hindsight,hindsightai,Hindsight: Agent Memory That Learns,Python,73312,8313,1,2026-12-09,https://github.com/hindsightai/hindsight
-87,GestaltX,huamidev,"An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",Swift,8033,7830,1,2026-11-10,https://github.com/huamidev/GestaltX
-88,tailremote,LewisOrton,"The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over…",C,12748,7809,1,2026-12-14,https://github.com/LewisOrton/tailremote
+86,tailremote,LewisOrton,"The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over…",C,13280,8341,1,2026-12-14,https://github.com/LewisOrton/tailremote
+87,hindsight,hindsightai,Hindsight: Agent Memory That Learns,Python,73312,8313,1,2026-12-09,https://github.com/hindsightai/hindsight
+88,GestaltX,huamidev,"An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",Swift,8033,7830,1,2026-11-10,https://github.com/huamidev/GestaltX
 89,jailbreaks,togg53192-cmd,LIST OF ALL MY JAILBREAKS,—,12532,7701,1,2026-10-27,https://github.com/togg53192-cmd/jailbreaks
 90,AFFiNE,toeverything,"There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning,…",TypeScript,82245,7605,1,2026-11-19,https://github.com/toeverything/AFFiNE
 91,ghidra,NationalSecurityAgency,Ghidra is a software reverse engineering (SRE) framework,Java,91337,7602,1,2026-10-14,https://github.com/NationalSecurityAgency/ghidra
@@ -94,8 +94,8 @@ Rank,Project,Made by,What it does,Language,Total stars,Stars gained since first 
 93,openidea,l0ng-ai,"The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app:…",TypeScript,9483,7138,1,2026-11-01,https://github.com/l0ng-ai/openidea
 94,portwatch-vi,4lwayz,"Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",JavaScript,9241,7031,1,2026-11-24,https://github.com/4lwayz/portwatch-vi
 95,graphify,Graphify-Labs,"Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill…",Python,135800,6903,1,2026-10-21,https://github.com/Graphify-Labs/graphify
-96,opensky,saadkamal,"The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text…",JavaScript,6895,6895,1,2026-12-16,https://github.com/saadkamal/opensky
-97,magpie,yetone,"Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.",Go,19296,6805,1,2026-10-14,https://github.com/yetone/magpie
-98,ai-pose-gallery-zh,anhao,中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊,TypeScript,9126,6525,1,2026-10-29,https://github.com/anhao/ai-pose-gallery-zh
-99,100x-engineer-skill,DeadInternetStudios,"100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",JavaScript,8637,6506,1,2026-11-29,https://github.com/DeadInternetStudios/100x-engineer-skill
+96,opensky,saadkamal,"The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text…",JavaScript,7268,6895,1,2026-12-16,https://github.com/saadkamal/opensky
+97,100x-engineer-skill,DeadInternetStudios,"100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",JavaScript,8947,6816,1,2026-11-29,https://github.com/DeadInternetStudios/100x-engineer-skill
+98,magpie,yetone,"Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.",Go,19296,6805,1,2026-10-14,https://github.com/yetone/magpie
+99,ai-pose-gallery-zh,anhao,中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊,TypeScript,9126,6525,1,2026-10-29,https://github.com/anhao/ai-pose-gallery-zh
 100,univer,dream-num,"Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into…",TypeScript,31424,6436,1,2026-11-15,https://github.com/dream-num/univer
