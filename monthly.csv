@@ -3,27 +3,27 @@ December 2026,1,orca,stablyai,"Orca lets you run a fleet of bots with your own s
 December 2026,2,t3code,pingdotgg,"The best way to control Claude Code, Codex and more from any computer or phone",TypeScript,57958,111631,https://github.com/pingdotgg/t3code
 December 2026,3,dsh-Go,ccch1mneyyy,dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。,Dart,45903,76583,https://github.com/ccch1mneyyy/dsh-Go
 December 2026,4,VoiceStudio,debpalash,"VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing,…",Python,44593,132496,https://github.com/debpalash/VoiceStudio
-December 2026,5,freefall,walidboulanouar,"The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any…",Python,43290,43290,https://github.com/walidboulanouar/freefall
+December 2026,5,freefall,walidboulanouar,"The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any…",Python,44029,44029,https://github.com/walidboulanouar/freefall
 December 2026,6,hyperframes,heygen-com,Write HTML. Render video. Built for agents.,TypeScript,40821,108137,https://github.com/heygen-com/hyperframes
-December 2026,7,sculta,wrong-nebula,"A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling,…",Rust,37975,37975,https://github.com/wrong-nebula/sculta
+December 2026,7,sculta,wrong-nebula,"A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling,…",Rust,38993,38993,https://github.com/wrong-nebula/sculta
 December 2026,8,ponytail,DietrichGebert,Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.,JavaScript,37467,211755,https://github.com/DietrichGebert/ponytail
 December 2026,9,skills,mattpocock,Skills for Real Engineers. Straight from my .agents directory.,Shell,34049,354458,https://github.com/mattpocock/skills
-December 2026,10,rattle,anthropics,(no description),Rust,33138,33138,https://github.com/anthropics/rattle
+December 2026,10,rattle,anthropics,(no description),Rust,33392,33392,https://github.com/anthropics/rattle
 December 2026,11,Strata,Niko1221,Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports…,C++,32734,63608,https://github.com/Niko1221/Strata
-December 2026,12,mitnc,the-shop,"MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",—,24525,24525,https://github.com/the-shop/mitnc
-December 2026,13,iDroid,tiann,Open an app. You're in iOS.,C++,20906,20906,https://github.com/tiann/iDroid
+December 2026,12,mitnc,the-shop,"MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",—,24944,24944,https://github.com/the-shop/mitnc
+December 2026,13,iDroid,tiann,Open an app. You're in iOS.,C++,21321,21321,https://github.com/tiann/iDroid
 December 2026,14,ECC,affaan-m,"The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development…",JavaScript,19885,326049,https://github.com/affaan-m/ECC
 December 2026,15,security-audit-skill,cloudflare,"A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",JavaScript,19213,86910,https://github.com/cloudflare/security-audit-skill
 December 2026,16,vodka,skuza-oss,VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community:…,HLSL,17718,17718,https://github.com/skuza-oss/vodka
-December 2026,17,larp,larpcity,LarpCity main repository.,HLSL,16984,16984,https://github.com/larpcity/larp
-December 2026,18,tailremote,LewisOrton,"The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over…",C,16565,16565,https://github.com/LewisOrton/tailremote
+December 2026,17,tailremote,LewisOrton,"The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over…",C,17043,17043,https://github.com/LewisOrton/tailremote
+December 2026,18,larp,larpcity,LarpCity main repository.,HLSL,16984,16984,https://github.com/larpcity/larp
 December 2026,19,skills,anthropics,Public repository for Agent Skills,Python,15716,211539,https://github.com/anthropics/skills
 December 2026,20,Decepticon,BitterSecurity,Autonomous Hacking Agent for Red Team,Python,14073,21601,https://github.com/BitterSecurity/Decepticon
 December 2026,21,rscode,rokartur,"Visual Studio Code, rebuilt in Rust",Rust,14073,15733,https://github.com/rokartur/rscode
 December 2026,22,Hentai-Park,twobirdsfly,"跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos,…",TypeScript,13632,23338,https://github.com/twobirdsfly/Hentai-Park
-December 2026,23,NoModem,jonathanmuller,"LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM,…",C,11501,11501,https://github.com/jonathanmuller/NoModem
-December 2026,24,Argus,Ray-lea,"现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",Rust,11319,30650,https://github.com/Ray-lea/Argus
-December 2026,25,FreeHand,microsoft,"The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back.…",Python,11203,12521,https://github.com/microsoft/FreeHand
+December 2026,23,blood,anomalyco,A stupidly fast language for building anything.,C,12683,12683,https://github.com/anomalyco/blood
+December 2026,24,NoModem,jonathanmuller,"LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM,…",C,11776,11776,https://github.com/jonathanmuller/NoModem
+December 2026,25,Argus,Ray-lea,"现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",Rust,11319,30650,https://github.com/Ray-lea/Argus
 November 2026,1,craft-anything,storytold,"Craft Anything: understand how any software works, and craft your own.",Rust,42872,45509,https://github.com/storytold/craft-anything
 November 2026,2,dsh-Go,ccch1mneyyy,dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。,Dart,27517,30680,https://github.com/ccch1mneyyy/dsh-Go
 November 2026,3,Leonida,ItsNotRexed,Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6,Python,23867,23867,https://github.com/ItsNotRexed/Leonida
