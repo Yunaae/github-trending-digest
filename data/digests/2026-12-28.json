@@ -1,0 +1,193 @@
+[
+ {
+  "name": "the-shop/mitnc",
+  "gain": 19162,
+  "stars": 25762,
+  "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+  "created_at": "2026-12-19"
+ },
+ {
+  "name": "anomalyco/blood",
+  "gain": 16133,
+  "stars": 18771,
+  "description": "A stupidly fast language for building anything.",
+  "language": "C",
+  "created_at": "2026-12-12"
+ },
+ {
+  "name": "Ray-lea/Argus",
+  "gain": 11111,
+  "stars": 41491,
+  "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+  "language": "Rust"
+ },
+ {
+  "name": "walidboulanouar/freefall",
+  "gain": 11071,
+  "stars": 46021,
+  "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+  "language": "Python",
+  "created_at": "2026-12-15"
+ },
+ {
+  "name": "anthropics/rattle",
+  "gain": 10880,
+  "stars": 34020,
+  "language": "Rust",
+  "created_at": "2026-12-17"
+ },
+ {
+  "name": "fursonek/smooth",
+  "gain": 10146,
+  "stars": 10146,
+  "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+  "language": "Rust",
+  "created_at": "2026-12-24"
+ },
+ {
+  "name": "Leonxlnx/cinetic",
+  "gain": 8024,
+  "stars": 15066,
+  "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+  "language": "TypeScript"
+ },
+ {
+  "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "gain": 7935,
+  "stars": 174574,
+  "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+  "language": "Python"
+ },
+ {
+  "name": "NVIDIA/NOCA",
+  "gain": 7912,
+  "stars": 11747,
+  "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+  "language": "Python"
+ },
+ {
+  "name": "yetone/alma",
+  "gain": 7570,
+  "stars": 7570,
+  "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+  "language": "Go",
+  "created_at": "2026-12-24"
+ },
+ {
+  "name": "wrong-nebula/sculta",
+  "gain": 7461,
+  "stars": 40996,
+  "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+  "language": "Rust",
+  "created_at": "2026-12-02"
+ },
+ {
+  "name": "kalil0321/reverse-api-engineer",
+  "gain": 7331,
+  "stars": 14528,
+  "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+  "language": "Python"
+ },
+ {
+  "name": "LewisOrton/tailremote",
+  "gain": 7155,
+  "stars": 19182,
+  "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+  "language": "C",
+  "created_at": "2026-12-02"
+ },
+ {
+  "name": "google/GNM",
+  "gain": 6797,
+  "stars": 10968,
+  "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+  "language": "Python"
+ },
+ {
+  "name": "21ar/open-ui",
+  "gain": 5871,
+  "stars": 5871,
+  "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+  "language": "Python",
+  "created_at": "2026-12-21"
+ },
+ {
+  "name": "jonathanmuller/NoModem",
+  "gain": 5604,
+  "stars": 12174,
+  "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+  "language": "C",
+  "created_at": "2026-12-17"
+ },
+ {
+  "name": "anomalyco/bloodshot",
+  "gain": 5362,
+  "stars": 5362,
+  "description": "A code-first film studio written in Blood",
+  "language": "C",
+  "created_at": "2026-12-25"
+ },
+ {
+  "name": "tiann/iDroid",
+  "gain": 5132,
+  "stars": 22507,
+  "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+  "language": "C++",
+  "created_at": "2026-12-09"
+ },
+ {
+  "name": "future-agi/omega",
+  "gain": 4705,
+  "stars": 7083,
+  "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+  "language": "TypeScript",
+  "created_at": "2026-12-10"
+ },
+ {
+  "name": "context-dot-dev/blood-browser",
+  "gain": 3946,
+  "stars": 3946,
+  "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+  "language": "JavaScript",
+  "created_at": "2026-12-25"
+ },
+ {
+  "name": "azakhary/humanoit",
+  "gain": 3645,
+  "stars": 8449,
+  "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+  "language": "JavaScript",
+  "created_at": "2026-12-15"
+ },
+ {
+  "name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+  "gain": 3287,
+  "stars": 3287,
+  "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+  "created_at": "2026-12-24"
+ },
+ {
+  "name": "doorlessai/explainer-video",
+  "gain": 3214,
+  "stars": 7345,
+  "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+  "language": "HTML",
+  "created_at": "2026-12-06"
+ },
+ {
+  "name": "sai2fast/zword",
+  "gain": 3096,
+  "stars": 7063,
+  "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+  "language": "Rust",
+  "created_at": "2026-12-07"
+ },
+ {
+  "name": "codeWithNitish01/OpenUltron",
+  "gain": 3038,
+  "stars": 5134,
+  "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
+  "language": "Python",
+  "created_at": "2026-11-28"
+ }
+]

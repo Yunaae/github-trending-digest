@@ -10,13 +10,13 @@ December 2026,8,ponytail,DietrichGebert,Makes your AI agent think like the lazie
 December 2026,9,skills,mattpocock,Skills for Real Engineers. Straight from my .agents directory.,Shell,34049,354458,https://github.com/mattpocock/skills
 December 2026,10,rattle,anthropics,(no description),Rust,34020,34020,https://github.com/anthropics/rattle
 December 2026,11,Strata,Niko1221,Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports…,C++,32734,63608,https://github.com/Niko1221/Strata
-December 2026,12,mitnc,the-shop,"MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",—,25762,25762,https://github.com/the-shop/mitnc
+December 2026,12,mitnc,the-shop,MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric…,—,25762,25762,https://github.com/the-shop/mitnc
 December 2026,13,Agent-Reach,Panniantong,"Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili,…",Python,25243,128115,https://github.com/Panniantong/Agent-Reach
-December 2026,14,iDroid,tiann,Open an app. You're in iOS.,C++,22507,22507,https://github.com/tiann/iDroid
+December 2026,14,iDroid,tiann,"Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",C++,22507,22507,https://github.com/tiann/iDroid
 December 2026,15,ECC,affaan-m,"The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development…",JavaScript,19885,326049,https://github.com/affaan-m/ECC
 December 2026,16,Decepticon,BitterSecurity,Autonomous Hacking Agent for Red Team,Python,19614,27142,https://github.com/BitterSecurity/Decepticon
 December 2026,17,security-audit-skill,cloudflare,"A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",JavaScript,19213,86910,https://github.com/cloudflare/security-audit-skill
-December 2026,18,tailremote,LewisOrton,"The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over…",C,19182,19182,https://github.com/LewisOrton/tailremote
+December 2026,18,tailremote,LewisOrton,"The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over…",C,19182,19182,https://github.com/LewisOrton/tailremote
 December 2026,19,blood,anomalyco,A stupidly fast language for building anything.,C,18771,18771,https://github.com/anomalyco/blood
 December 2026,20,vodka,skuza-oss,VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community:…,HLSL,17718,17718,https://github.com/skuza-oss/vodka
 December 2026,21,larp,larpcity,LarpCity main repository.,HLSL,16984,16984,https://github.com/larpcity/larp
