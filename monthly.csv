@@ -1,22 +1,22 @@
 Month,Rank,Project,Made by,What it does,Language,Stars gained this month,Total stars,Link
 December 2026,1,orca,stablyai,"Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on…",TypeScript,103196,209797,https://github.com/stablyai/orca
 December 2026,2,t3code,pingdotgg,"The best way to control Claude Code, Codex and more from any computer or phone",TypeScript,57958,111631,https://github.com/pingdotgg/t3code
-December 2026,3,freefall,walidboulanouar,"The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any…",Python,47429,47429,https://github.com/walidboulanouar/freefall
+December 2026,3,freefall,walidboulanouar,"The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any…",Python,48089,48089,https://github.com/walidboulanouar/freefall
 December 2026,4,dsh-Go,ccch1mneyyy,dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。,Dart,45903,76583,https://github.com/ccch1mneyyy/dsh-Go
 December 2026,5,VoiceStudio,debpalash,"VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing,…",Python,44593,132496,https://github.com/debpalash/VoiceStudio
-December 2026,6,sculta,wrong-nebula,"A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling,…",Rust,42280,42280,https://github.com/wrong-nebula/sculta
-December 2026,7,skills,mattpocock,Skills for Real Engineers. Straight from my .agents directory.,Shell,41374,361783,https://github.com/mattpocock/skills
+December 2026,6,sculta,wrong-nebula,"A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling,…",Rust,42921,42921,https://github.com/wrong-nebula/sculta
+December 2026,7,skills,mattpocock,Skills for Real Engineers. Straight from my .agents directory.,Shell,42760,363169,https://github.com/mattpocock/skills
 December 2026,8,hyperframes,heygen-com,Write HTML. Render video. Built for agents.,TypeScript,40821,108137,https://github.com/heygen-com/hyperframes
 December 2026,9,ponytail,DietrichGebert,Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.,JavaScript,37467,211755,https://github.com/DietrichGebert/ponytail
-December 2026,10,rattle,anthropics,(no description),Rust,34490,34490,https://github.com/anthropics/rattle
+December 2026,10,rattle,anthropics,(no description),Rust,34680,34680,https://github.com/anthropics/rattle
 December 2026,11,impeccable,pbakaus,"The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI…",Rust,33354,133568,https://github.com/pbakaus/impeccable
 December 2026,12,Strata,Niko1221,Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports…,C++,32734,63608,https://github.com/Niko1221/Strata
-December 2026,13,Agent-Reach,Panniantong,"Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili,…",Python,26836,129708,https://github.com/Panniantong/Agent-Reach
-December 2026,14,blood,anomalyco,A stupidly fast language for building anything.,C,26306,26306,https://github.com/anomalyco/blood
-December 2026,15,mitnc,the-shop,MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric…,—,26246,26246,https://github.com/the-shop/mitnc
-December 2026,16,Decepticon,BitterSecurity,Autonomous Hacking Agent for Red Team,Python,23842,31370,https://github.com/BitterSecurity/Decepticon
-December 2026,17,iDroid,tiann,"Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",C++,23834,23834,https://github.com/tiann/iDroid
-December 2026,18,tailremote,LewisOrton,"The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over…",C,20343,20343,https://github.com/LewisOrton/tailremote
+December 2026,13,blood,anomalyco,A stupidly fast language for building anything.,C,30888,30888,https://github.com/anomalyco/blood
+December 2026,14,Agent-Reach,Panniantong,"Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili,…",Python,26836,129708,https://github.com/Panniantong/Agent-Reach
+December 2026,15,mitnc,the-shop,MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric…,—,26565,26565,https://github.com/the-shop/mitnc
+December 2026,16,iDroid,tiann,"Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",C++,24601,24601,https://github.com/tiann/iDroid
+December 2026,17,Decepticon,BitterSecurity,Autonomous Hacking Agent for Red Team,Python,23842,31370,https://github.com/BitterSecurity/Decepticon
+December 2026,18,tailremote,LewisOrton,"The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over…",C,20755,20755,https://github.com/LewisOrton/tailremote
 December 2026,19,ECC,affaan-m,"The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development…",JavaScript,19885,326049,https://github.com/affaan-m/ECC
 December 2026,20,jailbreaks,togg53192-cmd,LIST OF ALL MY JAILBREAKS,—,19815,32347,https://github.com/togg53192-cmd/jailbreaks
 December 2026,21,security-audit-skill,cloudflare,"A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",JavaScript,19213,86910,https://github.com/cloudflare/security-audit-skill

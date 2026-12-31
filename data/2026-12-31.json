@@ -1,0 +1,790 @@
+[
+ {
+  "name": "0x0funky/agent-sprite-forge",
+  "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+  "language": "Python",
+  "stars": 15553,
+  "stars_today": 1251,
+  "trending": true
+ },
+ {
+  "name": "11charts/11charts-app",
+  "description": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
+  "language": "",
+  "stars": 1847,
+  "created_at": "2026-12-12"
+ },
+ {
+  "name": "21ar/open-ui",
+  "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+  "language": "Python",
+  "stars": 6831,
+  "created_at": "2026-12-21"
+ },
+ {
+  "name": "51bodila/all-uncensored-ai",
+  "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+  "language": "Python",
+  "stars": 9949,
+  "created_at": "2026-12-10"
+ },
+ {
+  "name": "51bodila/quant-trading-math",
+  "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+  "language": "Python",
+  "stars": 4221,
+  "created_at": "2026-12-09"
+ },
+ {
+  "name": "ACE-Music/ACE-Music-V1-Flash",
+  "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+  "language": "JavaScript",
+  "stars": 8915,
+  "created_at": "2026-12-11"
+ },
+ {
+  "name": "Aditya1404Sal/wasmdroid",
+  "description": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
+  "language": "Go",
+  "stars": 2933,
+  "created_at": "2026-12-06"
+ },
+ {
+  "name": "BilibiliSponsorBlock/plugin",
+  "description": "我将如闪电般空降！",
+  "language": "TypeScript",
+  "stars": 2207,
+  "created_at": "2026-12-05"
+ },
+ {
+  "name": "Bndrwe/bob",
+  "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
+  "language": "Python",
+  "stars": 5370,
+  "created_at": "2026-12-18"
+ },
+ {
+  "name": "CMToolbox/WARP.yaml",
+  "description": "把 Cloudflare WARP 变成可直接导入 mihomo / Clash Meta 与小火箭的订阅链接：单文件 Worker 后端 + 管理面板，支持 AmneziaWG、MASQUE(H2/H3) 与 VPN Gate 住宅落地节点，一键部署到 Cloudflare Workers。",
+  "language": "JavaScript",
+  "stars": 2383,
+  "created_at": "2026-12-11"
+ },
+ {
+  "name": "Cosmo/pectin",
+  "description": "Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration.",
+  "language": "C",
+  "stars": 2749,
+  "created_at": "2026-12-16"
+ },
+ {
+  "name": "Covex-Code/covex-neuron",
+  "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+  "language": "Python",
+  "stars": 3416,
+  "created_at": "2026-12-05"
+ },
+ {
+  "name": "DeadInternetStudios/wet-pixels",
+  "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+  "language": "Python",
+  "stars": 3363,
+  "created_at": "2026-12-30"
+ },
+ {
+  "name": "EL4CTEO/rust-blender-mcp",
+  "description": "Blender MCP, in Rust. 20x faster tool calls.",
+  "language": "Rust",
+  "stars": 1855,
+  "created_at": "2026-12-03"
+ },
+ {
+  "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+  "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+  "language": "C++",
+  "stars": 4421,
+  "created_at": "2026-12-16"
+ },
+ {
+  "name": "HKUDS/Game-Anything",
+  "description": "Game-Anything: Play Games. Learn Anything",
+  "language": "JavaScript",
+  "stars": 10167,
+  "created_at": "2026-12-06"
+ },
+ {
+  "name": "IA-pour-adultes/ai-best-video-tool",
+  "description": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
+  "language": "",
+  "stars": 1931,
+  "created_at": "2026-12-14"
+ },
+ {
+  "name": "KeygraphHQ/shannon",
+  "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+  "language": "TypeScript",
+  "stars": 55791,
+  "stars_today": 178,
+  "trending": true
+ },
+ {
+  "name": "KrisWuli006/k-graph-saas",
+  "description": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server.",
+  "language": "Python",
+  "stars": 1948,
+  "created_at": "2026-12-10"
+ },
+ {
+  "name": "LewisOrton/tailremote",
+  "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+  "language": "C",
+  "stars": 20755,
+  "created_at": "2026-12-02"
+ },
+ {
+  "name": "LiteLoaderCC/LiteloaderCC",
+  "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+  "language": "JavaScript",
+  "stars": 3496,
+  "created_at": "2026-12-23"
+ },
+ {
+  "name": "MiG-NJU/MiniSkydive",
+  "description": "✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+  "language": "Python",
+  "stars": 1840,
+  "created_at": "2026-12-16"
+ },
+ {
+  "name": "MiniMax-AI/MFlashKV",
+  "description": "",
+  "language": "C++",
+  "stars": 3553,
+  "created_at": "2026-12-05"
+ },
+ {
+  "name": "Misakago/langcore-live2d-studio",
+  "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+  "language": "TypeScript",
+  "stars": 4306,
+  "created_at": "2026-12-09"
+ },
+ {
+  "name": "NVlabs/nanolize",
+  "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
+  "language": "Python",
+  "stars": 4713,
+  "created_at": "2026-12-04"
+ },
+ {
+  "name": "NarYuki/Droidmony",
+  "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+  "language": "Kotlin",
+  "stars": 3095,
+  "created_at": "2026-12-28"
+ },
+ {
+  "name": "OpenBMB/MiniCPM-o",
+  "description": "See, listen, and speak while thinking and acting.",
+  "language": "Python",
+  "stars": 27883,
+  "stars_today": 208,
+  "trending": true
+ },
+ {
+  "name": "PycKamil/skyfall",
+  "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+  "language": "Swift",
+  "stars": 3430,
+  "created_at": "2026-12-19"
+ },
+ {
+  "name": "QwenLM/Qwen-SVG",
+  "description": "",
+  "language": "",
+  "stars": 3976,
+  "created_at": "2026-12-08"
+ },
+ {
+  "name": "QwinkleTee/fastsh",
+  "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+  "language": "Rust",
+  "stars": 2954,
+  "created_at": "2026-12-06"
+ },
+ {
+  "name": "RitOnchain/awesome-claude-trading",
+  "description": "Curated list of awesome Claude trading resources.",
+  "language": "Python",
+  "stars": 4884,
+  "created_at": "2026-12-08"
+ },
+ {
+  "name": "RitOnchain/awesome-free-ai-apis",
+  "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+  "language": "Python",
+  "stars": 3511,
+  "created_at": "2026-12-10"
+ },
+ {
+  "name": "RitOnchain/opentick",
+  "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+  "language": "HTML",
+  "stars": 1844,
+  "created_at": "2026-12-19"
+ },
+ {
+  "name": "Rover1218/PixelPerch",
+  "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+  "language": "Rust",
+  "stars": 3202,
+  "created_at": "2026-12-07"
+ },
+ {
+  "name": "SamG-Coder/ProcThreeTree",
+  "description": "",
+  "language": "JavaScript",
+  "stars": 2296,
+  "created_at": "2026-12-11"
+ },
+ {
+  "name": "SirilLM/siri-llm",
+  "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+  "language": "JavaScript",
+  "stars": 2958,
+  "created_at": "2026-12-16"
+ },
+ {
+  "name": "Sudhendra/pretrain-index",
+  "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+  "language": "TypeScript",
+  "stars": 1844,
+  "created_at": "2026-12-19"
+ },
+ {
+  "name": "Taichu-AI/ZDTaichu5.1-4B",
+  "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+  "language": "Python",
+  "stars": 3523,
+  "created_at": "2026-12-18"
+ },
+ {
+  "name": "TiElixir/blender-anything",
+  "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+  "language": "Python",
+  "stars": 2890,
+  "created_at": "2026-12-16"
+ },
+ {
+  "name": "aliumutidiz/frame-rust",
+  "description": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.",
+  "language": "Rust",
+  "stars": 2849,
+  "created_at": "2026-12-13"
+ },
+ {
+  "name": "andrew-babo/gflow4ai",
+  "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+  "language": "TypeScript",
+  "stars": 2146,
+  "created_at": "2026-12-29"
+ },
+ {
+  "name": "anomalyco/baku",
+  "description": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
+  "language": "Rust",
+  "stars": 1813,
+  "created_at": "2026-12-08"
+ },
+ {
+  "name": "anomalyco/blood",
+  "description": "A stupidly fast language for building anything.",
+  "language": "C",
+  "stars": 30888,
+  "created_at": "2026-12-12"
+ },
+ {
+  "name": "anomalyco/bloodshot",
+  "description": "A code-first film studio written in Blood",
+  "language": "C",
+  "stars": 8125,
+  "created_at": "2026-12-25"
+ },
+ {
+  "name": "anomalyco/darkline",
+  "description": "Darkline: a free, native PDF reader and editor",
+  "language": "Rust",
+  "stars": 2297,
+  "created_at": "2026-12-02"
+ },
+ {
+  "name": "anomalyco/tear",
+  "description": "Deterministic simulation and model-based testing. Verify your code.",
+  "language": "TypeScript",
+  "stars": 2388,
+  "created_at": "2026-12-10"
+ },
+ {
+  "name": "anshpay/simbox",
+  "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
+  "language": "Python",
+  "stars": 3861,
+  "created_at": "2026-12-08"
+ },
+ {
+  "name": "anthropics/crypto-notes",
+  "description": "",
+  "language": "Lean",
+  "stars": 2757,
+  "created_at": "2026-12-03"
+ },
+ {
+  "name": "anthropics/rattle",
+  "description": "",
+  "language": "Rust",
+  "stars": 34680,
+  "created_at": "2026-12-17"
+ },
+ {
+  "name": "atomsprout/vphone-windows",
+  "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+  "language": "Swift",
+  "stars": 2807,
+  "created_at": "2026-12-06"
+ },
+ {
+  "name": "azakhary/humanoit",
+  "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+  "language": "JavaScript",
+  "stars": 9207,
+  "created_at": "2026-12-15"
+ },
+ {
+  "name": "brocketdesign/cat-cursor",
+  "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+  "language": "Swift",
+  "stars": 1800,
+  "created_at": "2026-12-25"
+ },
+ {
+  "name": "bytedance/deer-flow",
+  "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+  "language": "Python",
+  "stars": 88047,
+  "stars_today": 329,
+  "trending": true
+ },
+ {
+  "name": "canaone-ca/canada-one",
+  "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+  "language": "JavaScript",
+  "stars": 1954,
+  "created_at": "2026-12-24"
+ },
+ {
+  "name": "cayden970207/nb3-pixel-craft",
+  "description": "Make a pixel-art game even if you can't draw: characters, pets, places, props and outfits.Open-source NB3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+  "language": "Python",
+  "stars": 2293,
+  "created_at": "2026-12-13"
+ },
+ {
+  "name": "constantterm/gln",
+  "description": "",
+  "language": "Lean",
+  "stars": 2778,
+  "created_at": "2026-12-29"
+ },
+ {
+  "name": "context-dot-dev/blood-browser",
+  "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+  "language": "JavaScript",
+  "stars": 5745,
+  "created_at": "2026-12-25"
+ },
+ {
+  "name": "datawhalechina/how-agentic",
+  "description": "📚 《从零开始设计智能体》",
+  "language": "Python",
+  "stars": 2676,
+  "created_at": "2026-12-04"
+ },
+ {
+  "name": "doorlessai/explainer-video",
+  "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+  "language": "HTML",
+  "stars": 8168,
+  "created_at": "2026-12-06"
+ },
+ {
+  "name": "emberian/swarmholler",
+  "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+  "language": "Python",
+  "stars": 3093,
+  "created_at": "2026-12-16"
+ },
+ {
+  "name": "erkamyaman/sleepytoken",
+  "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+  "language": "Rust",
+  "stars": 3008,
+  "created_at": "2026-12-08"
+ },
+ {
+  "name": "everettjf/PocketNT",
+  "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+  "language": "C++",
+  "stars": 3926,
+  "created_at": "2026-12-26"
+ },
+ {
+  "name": "facebookresearch/universal-brain",
+  "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+  "language": "Jupyter Notebook",
+  "stars": 1880,
+  "created_at": "2026-12-09"
+ },
+ {
+  "name": "firecrawl/firecrawl",
+  "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+  "language": "TypeScript",
+  "stars": 226968,
+  "stars_today": 1192,
+  "trending": true
+ },
+ {
+  "name": "fournarin/claymation",
+  "description": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
+  "language": "JavaScript",
+  "stars": 2169,
+  "created_at": "2026-12-11"
+ },
+ {
+  "name": "fursonek/smooth",
+  "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+  "language": "Rust",
+  "stars": 13913,
+  "created_at": "2026-12-24"
+ },
+ {
+  "name": "future-agi/omega",
+  "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+  "language": "TypeScript",
+  "stars": 8362,
+  "created_at": "2026-12-10"
+ },
+ {
+  "name": "gogoymh/ontology-anything",
+  "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+  "language": "Rust",
+  "stars": 1989,
+  "created_at": "2026-12-06"
+ },
+ {
+  "name": "hatchet-dev/hatchet",
+  "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+  "language": "Go",
+  "stars": 8620,
+  "stars_today": 22,
+  "trending": true
+ },
+ {
+  "name": "huami1314/Facet",
+  "description": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
+  "language": "Swift",
+  "stars": 2251,
+  "created_at": "2026-12-12"
+ },
+ {
+  "name": "igorsyrbu/openboard",
+  "description": "A modern local-first project manager for Mac, Windows, and Linux, with a CLI and MCP server for AI agents.",
+  "language": "Rust",
+  "stars": 2161,
+  "created_at": "2026-12-04"
+ },
+ {
+  "name": "jonathanmuller/NoModem",
+  "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+  "language": "C",
+  "stars": 12518,
+  "created_at": "2026-12-17"
+ },
+ {
+  "name": "khanhduytran0/3uFPSync",
+  "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+  "language": "Python",
+  "stars": 2279,
+  "created_at": "2026-12-19"
+ },
+ {
+  "name": "larp-more-better/larp-more-better",
+  "description": "",
+  "language": "Rust",
+  "stars": 2926,
+  "created_at": "2026-12-10"
+ },
+ {
+  "name": "lostfnm/hotd0g",
+  "description": "",
+  "language": "Objective-C",
+  "stars": 2620,
+  "created_at": "2026-12-11"
+ },
+ {
+  "name": "luka0x12/Lyra",
+  "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+  "language": "Python",
+  "stars": 2106,
+  "created_at": "2026-12-02"
+ },
+ {
+  "name": "lymvista/DeskDive",
+  "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
+  "language": "Rust",
+  "stars": 7422,
+  "created_at": "2026-12-15"
+ },
+ {
+  "name": "mattpocock/skills",
+  "description": "Skills for Real Engineers. Straight from my .agents directory.",
+  "language": "Shell",
+  "stars": 363169,
+  "stars_today": 1482,
+  "trending": true
+ },
+ {
+  "name": "mikutyan4/P-Accept",
+  "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
+  "language": "Python",
+  "stars": 2058,
+  "created_at": "2026-12-08"
+ },
+ {
+  "name": "mirabase/mirabase",
+  "description": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
+  "language": "TypeScript",
+  "stars": 2188,
+  "created_at": "2026-12-07"
+ },
+ {
+  "name": "mrnote-ai/MRNote",
+  "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+  "language": "TypeScript",
+  "stars": 4967,
+  "created_at": "2026-12-02"
+ },
+ {
+  "name": "museaigen/awesome-muse-prompts",
+  "description": "Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.",
+  "language": "",
+  "stars": 2544,
+  "created_at": "2026-12-11"
+ },
+ {
+  "name": "mxhm11cr/WSM",
+  "description": "Run Mac apps across Windows monitors or use Mac mode. Choose shared folders, clipboard and keyboard behavior. Generally stable with macOS Tahoe; macOS 27 is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+  "language": "C++",
+  "stars": 9005,
+  "created_at": "2026-12-02"
+ },
+ {
+  "name": "nexu-io/opentv",
+  "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+  "language": "TypeScript",
+  "stars": 2965,
+  "created_at": "2026-12-14"
+ },
+ {
+  "name": "nvdriver/nvdriver-windows",
+  "description": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
+  "language": "Rust",
+  "stars": 2344,
+  "created_at": "2026-12-03"
+ },
+ {
+  "name": "opendatalab/MinerU",
+  "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+  "language": "Python",
+  "stars": 90264,
+  "stars_today": 971,
+  "trending": true
+ },
+ {
+  "name": "petergpt/cpp-3d-styles",
+  "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+  "language": "C++",
+  "stars": 3402,
+  "created_at": "2026-12-11"
+ },
+ {
+  "name": "physicsdolphin/nv-uefi-unlocker",
+  "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+  "language": "Rust",
+  "stars": 7073,
+  "stars_today": 1777,
+  "trending": true
+ },
+ {
+  "name": "pingdotgg/t3os",
+  "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+  "language": "Python",
+  "stars": 2005,
+  "created_at": "2026-12-21"
+ },
+ {
+  "name": "recompdev/tequila",
+  "description": "Tequila  —  Visual-parity & stability launcher for Windows (NVIDIA RTX) — flagship ray tracing, refined shaders, smooth frame pacing, and a custom desktop launcher.",
+  "language": "HLSL",
+  "stars": 2957,
+  "created_at": "2026-12-11"
+ },
+ {
+  "name": "rustyardorg/rustyard",
+  "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+  "language": "Rust",
+  "stars": 2130,
+  "created_at": "2026-12-14"
+ },
+ {
+  "name": "rysana-os/ftlc",
+  "description": "FTLC is a C and C++ compiler",
+  "language": "C++",
+  "stars": 2223,
+  "created_at": "2026-12-25"
+ },
+ {
+  "name": "saadkamal/opensky",
+  "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+  "language": "JavaScript",
+  "stars": 10081,
+  "created_at": "2026-12-14"
+ },
+ {
+  "name": "sai2fast/zword",
+  "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+  "language": "Rust",
+  "stars": 7426,
+  "created_at": "2026-12-07"
+ },
+ {
+  "name": "shengshu-ai/Vidu-S3",
+  "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+  "language": "Python",
+  "stars": 2658,
+  "created_at": "2026-12-07"
+ },
+ {
+  "name": "shinyobjectz/raea",
+  "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+  "language": "TypeScript",
+  "stars": 9054,
+  "stars_today": 1489,
+  "trending": true
+ },
+ {
+  "name": "soxoj/maigret",
+  "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+  "language": "Python",
+  "stars": 42640,
+  "stars_today": 134,
+  "trending": true
+ },
+ {
+  "name": "stencil-hq/tern",
+  "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+  "language": "Rust",
+  "stars": 3638,
+  "created_at": "2026-12-08"
+ },
+ {
+  "name": "superdesk-one/superdesk",
+  "description": "Tokenized stocks next to the real share price, and 22 market radars for crypto and stocks. Runs in the browser, with an MCP server for AI agents.",
+  "language": "",
+  "stars": 2047,
+  "created_at": "2026-12-20"
+ },
+ {
+  "name": "the-shop/mitnc",
+  "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+  "language": "",
+  "stars": 26565,
+  "created_at": "2026-12-19"
+ },
+ {
+  "name": "thom-heinrich/piratecontextprotocol",
+  "description": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). Created by Thom Heinrich.",
+  "language": "Python",
+  "stars": 2139,
+  "created_at": "2026-12-20"
+ },
+ {
+  "name": "tiann/iDroid",
+  "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+  "language": "C++",
+  "stars": 24601,
+  "created_at": "2026-12-09"
+ },
+ {
+  "name": "vunokfertoas/codex-jailbreak",
+  "description": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+  "language": "Python",
+  "stars": 1976,
+  "created_at": "2026-12-21"
+ },
+ {
+  "name": "walidboulanouar/freefall",
+  "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+  "language": "Python",
+  "stars": 48089,
+  "created_at": "2026-12-15"
+ },
+ {
+  "name": "warpdotdev/open-factory-spec",
+  "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+  "language": "",
+  "stars": 1986,
+  "created_at": "2026-12-09"
+ },
+ {
+  "name": "wrong-nebula/sculta",
+  "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+  "language": "Rust",
+  "stars": 42921,
+  "created_at": "2026-12-02"
+ },
+ {
+  "name": "xikhar/pixelcore",
+  "description": "An Agent Skill for making pixel art games and animations",
+  "language": "JavaScript",
+  "stars": 4033,
+  "created_at": "2026-12-04"
+ },
+ {
+  "name": "yetone/alma",
+  "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+  "language": "Go",
+  "stars": 8420,
+  "created_at": "2026-12-24"
+ },
+ {
+  "name": "yushu-ing/MacOverseas",
+  "description": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
+  "language": "Swift",
+  "stars": 2045,
+  "created_at": "2026-12-16"
+ },
+ {
+  "name": "zhenbai123/GPT-code-video-skills",
+  "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包工作、千问、MiniMax、Kimi 都适用｜支持6语言切换）— 内置零依赖视频逆向取证、提示词反推、3级拆片档案、6语言HTML/PDF报告、高保真复刻标准、开源生态实时检索与纯代码动画导演",
+  "language": "Python",
+  "stars": 2023,
+  "created_at": "2026-12-12"
+ },
+ {
+  "name": "zhinea/tinydroid",
+  "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+  "language": "Rust",
+  "stars": 4136,
+  "created_at": "2026-12-28"
+ }
+]
