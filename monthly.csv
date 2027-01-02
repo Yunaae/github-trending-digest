@@ -1,29 +1,29 @@
 Month,Rank,Project,Made by,What it does,Language,Stars gained this month,Total stars,Link
-January 2027,1,unsloth,unslothai,"Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",Python,3595,86394,https://github.com/unslothai/unsloth
-January 2027,2,blood,anomalyco,A stupidly fast language for building anything.,C,3223,34111,https://github.com/anomalyco/blood
-January 2027,3,SkillEvaluator,NVIDIA,"Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness…",Python,1970,5489,https://github.com/NVIDIA/SkillEvaluator
-January 2027,4,nv-uefi-unlocker,physicsdolphin,UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system…,Rust,1590,8663,https://github.com/physicsdolphin/nv-uefi-unlocker
-January 2027,5,llmfit,AlexsJones,Hundreds of models & providers. One command to find what runs on your hardware.,Rust,1569,42301,https://github.com/AlexsJones/llmfit
-January 2027,6,wet-pixels,DeadInternetStudios,"Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D…",Python,1403,4766,https://github.com/DeadInternetStudios/wet-pixels
-January 2027,7,skills,mattpocock,Skills for Real Engineers. Straight from my .agents directory.,Shell,1052,364209,https://github.com/mattpocock/skills
-January 2027,8,PocketNT,everettjf,"Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own…",C++,975,4901,https://github.com/everettjf/PocketNT
-January 2027,9,firecrawl,firecrawl,"Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",TypeScript,912,227870,https://github.com/firecrawl/firecrawl
-January 2027,10,smooth,fursonek,"A bar, home panel, Start and window switcher for Windows 11, written in Rust",Rust,849,14762,https://github.com/fursonek/smooth
-January 2027,11,tinydroid,zhinea,"An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows,…",Rust,817,4953,https://github.com/zhinea/tinydroid
-January 2027,12,maigret,soxoj,🕵️‍♂️ Collect a dossier on a person by username from 30K websites,Python,739,43379,https://github.com/soxoj/maigret
-January 2027,13,iDroid,tiann,"Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",C++,696,25297,https://github.com/tiann/iDroid
-January 2027,14,bloodshot,anomalyco,A code-first film studio written in Blood,C,668,8793,https://github.com/anomalyco/bloodshot
-January 2027,15,freefall,walidboulanouar,"The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any…",Python,484,48573,https://github.com/walidboulanouar/freefall
-January 2027,16,shannon,KeygraphHQ,"Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and…",TypeScript,450,56231,https://github.com/KeygraphHQ/shannon
-January 2027,17,Droidmony,NarYuki,"HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",Kotlin,441,3536,https://github.com/NarYuki/Droidmony
-January 2027,18,blood-browser,context-dot-dev,"A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP…",JavaScript,381,6126,https://github.com/context-dot-dev/blood-browser
-January 2027,19,react-bits,DavidHDev,"The largest open-source library of animated, interactive, and customizable React & Next.js components for building…",JavaScript,374,56234,https://github.com/DavidHDev/react-bits
-January 2027,20,MiniCPM-o,OpenBMB,"See, listen, and speak while thinking and acting.",Python,365,28226,https://github.com/OpenBMB/MiniCPM-o
-January 2027,21,hatchet,hatchet-dev,"🪓 An orchestration engine for background tasks, AI agents, and durable workflows",Go,326,8946,https://github.com/hatchet-dev/hatchet
-January 2027,22,gln,constantterm,(no description),Lean,310,3088,https://github.com/constantterm/gln
-January 2027,23,tequila,recompdev,"Tequila — Visual-parity & stability launcher for Windows (NVIDIA RTX) — flagship ray tracing, refined shaders, smooth…",HLSL,276,3233,https://github.com/recompdev/tequila
-January 2027,24,explainer-video,doorlessai,"Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in…",HTML,274,8442,https://github.com/doorlessai/explainer-video
-January 2027,25,t3os,pingdotgg,An OS for your agents. Pretty sloppy. Early alpha. Be careful.,Python,273,2278,https://github.com/pingdotgg/t3os
+January 2027,1,craft-anything,storytold,"Craft Anything: understand how any software works, and craft your own.",Rust,13391,58900,https://github.com/storytold/craft-anything
+January 2027,2,misterdownloadmanager,anefzaoui,"misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for…",Rust,10432,29278,https://github.com/anefzaoui/misterdownloadmanager
+January 2027,3,blood,anomalyco,A stupidly fast language for building anything.,C,6330,37218,https://github.com/anomalyco/blood
+January 2027,4,unsloth,unslothai,"Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",Python,4002,86801,https://github.com/unslothai/unsloth
+January 2027,5,nv-uefi-unlocker,physicsdolphin,UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system…,Rust,3546,10491,https://github.com/physicsdolphin/nv-uefi-unlocker
+January 2027,6,SkillEvaluator,NVIDIA,"Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness…",Python,2696,6215,https://github.com/NVIDIA/SkillEvaluator
+January 2027,7,skills,mattpocock,Skills for Real Engineers. Straight from my .agents directory.,Shell,2570,365592,https://github.com/mattpocock/skills
+January 2027,8,wet-pixels,DeadInternetStudios,"Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D…",Python,2370,5733,https://github.com/DeadInternetStudios/wet-pixels
+January 2027,9,smooth,fursonek,"A bar, home panel, Start and window switcher for Windows 11, written in Rust",Rust,2210,16123,https://github.com/fursonek/smooth
+January 2027,10,firecrawl,firecrawl,"Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",TypeScript,2032,228892,https://github.com/firecrawl/firecrawl
+January 2027,11,llmfit,AlexsJones,Hundreds of models & providers. One command to find what runs on your hardware.,Rust,1926,42658,https://github.com/AlexsJones/llmfit
+January 2027,12,PocketNT,everettjf,"Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own…",C++,1829,5755,https://github.com/everettjf/PocketNT
+January 2027,13,tinydroid,zhinea,"An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows,…",Rust,1789,5925,https://github.com/zhinea/tinydroid
+January 2027,14,raea,shinyobjectz,"Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and…",TypeScript,1523,10577,https://github.com/shinyobjectz/raea
+January 2027,15,maigret,soxoj,🕵️‍♂️ Collect a dossier on a person by username from 30K websites,Python,1515,44119,https://github.com/soxoj/maigret
+January 2027,16,iDroid,tiann,"Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",C++,1366,25967,https://github.com/tiann/iDroid
+January 2027,17,bloodshot,anomalyco,A code-first film studio written in Blood,C,1310,9435,https://github.com/anomalyco/bloodshot
+January 2027,18,Trapman,colombo-77,Endless honeypot maze for AI attack agents,JavaScript,1154,2954,https://github.com/colombo-77/Trapman
+January 2027,19,freefall,walidboulanouar,"The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any…",Python,972,49061,https://github.com/walidboulanouar/freefall
+January 2027,20,motty,t8y2,"SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview.…",Go,804,7247,https://github.com/t8y2/motty
+January 2027,21,blood-browser,context-dot-dev,"A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP…",JavaScript,797,6542,https://github.com/context-dot-dev/blood-browser
+January 2027,22,hatchet,hatchet-dev,"🪓 An orchestration engine for background tasks, AI agents, and durable workflows",Go,716,9308,https://github.com/hatchet-dev/hatchet
+January 2027,23,Droidmony,NarYuki,"HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",Kotlin,704,3799,https://github.com/NarYuki/Droidmony
+January 2027,24,NatuPy,mino-minomushi,自然な乳揺れを、科学する。Natural Breast Motion Physics in Python,Python,685,2877,https://github.com/mino-minomushi/NatuPy
+January 2027,25,explainer-video,doorlessai,"Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in…",HTML,615,8783,https://github.com/doorlessai/explainer-video
 December 2026,1,orca,stablyai,"Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on…",TypeScript,103196,209797,https://github.com/stablyai/orca
 December 2026,2,t3code,pingdotgg,"The best way to control Claude Code, Codex and more from any computer or phone",TypeScript,57958,111631,https://github.com/pingdotgg/t3code
 December 2026,3,freefall,walidboulanouar,"The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any…",Python,48089,48089,https://github.com/walidboulanouar/freefall
